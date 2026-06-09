@@ -1,0 +1,2402 @@
+[
+  {
+    "ID": 1,
+    "CauHoi": "Luật Hiến pháp chỉ điều chỉnh các quan hệ xã hội trong lĩnh vực chính trị và tổ chức bộ máy nhà nước.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Đối tượng điều chỉnh của Luật Hiến pháp bao trùm nhiều lĩnh vực, không chỉ chính trị, bộ máy nhà nước mà còn bao gồm cả các quan hệ xã hội cơ bản trong lĩnh vực kinh tế, văn hóa, giáo dục, khoa học, công nghệ và quyền con người, quyền công dân."
+  },
+  {
+    "ID": 2,
+    "CauHoi": "Quy phạm pháp luật Hiến pháp thường thiếu phần chế tài trong cấu trúc.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khác với các ngành luật khác thường có đủ 3 thành phần (Giả định, Quy định, Chế tài), quy phạm pháp luật Hiến pháp thường thiếu phần Chế tài. Lý do là Hiến pháp quy định những vấn đề chung nhất, chế tài vi phạm thường được chuyển hóa sang các luật chuyên ngành hoặc dưới dạng trách nhiệm chính trị."
+  },
+  {
+    "ID": 3,
+    "CauHoi": "Tất cả các đạo luật do Quốc hội ban hành đều là nguồn của ngành Luật Hiến pháp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Không phải toàn bộ văn bản luật đều là nguồn của Luật Hiến pháp, mà chỉ những văn bản luật chứa đựng quy phạm điều chỉnh các quan hệ xã hội thuộc đối tượng điều chỉnh của ngành luật này (như Luật Tổ chức Quốc hội, Luật Bầu cử...) mới được coi là nguồn."
+  },
+  {
+    "ID": 4,
+    "CauHoi": "Việc thông qua Hiến pháp hoặc sửa đổi Hiến pháp đòi hỏi phải có ít nhất một phần hai (1/2) tổng số đại biểu Quốc hội biểu quyết tán thành.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo quy trình làm Hiến pháp, việc thông qua hoặc sửa đổi Hiến pháp đòi hỏi đa số phiếu rất cao, phải có ít nhất hai phần ba (2/3) tổng số đại biểu Quốc hội biểu quyết tán thành, không phải 1/2 như các đạo luật thông thường."
+  },
+  {
+    "ID": 5,
+    "CauHoi": "Cơ chế bảo vệ Hiến pháp tại Việt Nam hiện nay là cơ chế bảo vệ theo mô hình Tòa án Hiến pháp chuyên trách.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Việt Nam áp dụng cơ chế bảo vệ Hiến pháp mang tính tổng hợp, phi tập trung, bao gồm Quốc hội, Ủy ban Thường vụ Quốc hội, Chủ tịch nước, và các cơ quan tư pháp phối hợp giám sát, chưa có cơ quan phán quyết chuyên trách như Tòa án Hiến pháp."
+  },
+  {
+    "ID": 6,
+    "CauHoi": "Quyền con người và quyền công dân là hai khái niệm hoàn toàn đồng nhất trong Luật Hiến pháp Việt Nam.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Hai khái niệm này có sự khác biệt: Quyền con người mang tính phổ quát, dành cho mọi cá nhân không phân biệt quốc tịch; trong khi đó, Quyền công dân hẹp hơn và gắn liền với quốc tịch Việt Nam (chủ thể đặc thù có mối liên kết pháp lý với Nhà nước)."
+  },
+  {
+    "ID": 7,
+    "CauHoi": "Quyền con người, quyền công dân tại Việt Nam là những quyền tuyệt đối, không thể bị hạn chế trong mọi hoàn cảnh.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo khoản 2 Điều 14 Hiến pháp 2013, quyền con người, quyền công dân không phải là tuyệt đối và có thể bị hạn chế theo quy định của luật trong trường hợp cần thiết vì lý do quốc phòng, an ninh quốc gia, trật tự an toàn xã hội, đạo đức xã hội, sức khỏe của cộng đồng."
+  },
+  {
+    "ID": 8,
+    "CauHoi": "Đảng Cộng sản Việt Nam không phải là một cơ quan nằm trong bộ máy nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đảng Cộng sản Việt Nam là lực lượng lãnh đạo Nhà nước và xã hội, là hạt nhân của hệ thống chính trị nhưng không phải là một cơ quan thực thi quyền lực hành chính hay lập pháp trong bộ máy nhà nước."
+  },
+  {
+    "ID": 9,
+    "CauHoi": "Mặt trận Tổ quốc Việt Nam có chức năng giám sát và phản biện xã hội đối với hoạt động của Đảng và Nhà nước.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Một trong các chức năng chủ yếu của Mặt trận Tổ quốc Việt Nam là thực hiện giám sát (theo dõi, đánh giá hoạt động của cơ quan nhà nước, cán bộ) và phản biện xã hội (nêu chính kiến, kiến nghị đối với dự thảo chủ trương, chính sách)."
+  },
+  {
+    "ID": 10,
+    "CauHoi": "Công dân Việt Nam đủ 18 tuổi trở lên có quyền ứng cử vào Quốc hội và Hội đồng nhân dân.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo Điều 27 Hiến pháp 2013, công dân đủ 18 tuổi trở lên có quyền bầu cử, còn quyền ứng cử đòi hỏi công dân phải đủ 21 tuổi trở lên."
+  },
+  {
+    "ID": 11,
+    "CauHoi": "Người bị mất năng lực hành vi dân sự không được ghi tên vào danh sách cử tri.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Điều 30 Luật Bầu cử 2015, người mất năng lực hành vi dân sự, người đang bị tước quyền bầu cử theo bản án, hoặc đang chấp hành hình phạt tù là những trường hợp không được ghi tên vào danh sách cử tri."
+  },
+  {
+    "ID": 12,
+    "CauHoi": "Nguyên tắc bỏ phiếu kín trong bầu cử yêu cầu cử tri không được nhờ người khác viết hộ phiếu bầu trong mọi trường hợp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Nguyên tắc trực tiếp yêu cầu cử tri tự bỏ phiếu, tuy nhiên pháp luật cho phép ngoại lệ hỗ trợ (nhờ người khác viết hộ, bỏ hộ) đối với trường hợp cử tri bị khuyết tật hoặc vì lý do đặc biệt mà luật cho phép hỗ trợ tại chỗ, miễn là vẫn đảm bảo tính bí mật của ý chí người bầu."
+  },
+  {
+    "ID": 13,
+    "CauHoi": "Mặt trận Tổ quốc Việt Nam đóng vai trò chủ trì và tổ chức hiệp thương lựa chọn, giới thiệu người ứng cử đại biểu Quốc hội.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Mặt trận Tổ quốc Việt Nam là cơ quan chủ trì 3 bước hiệp thương để thỏa thuận cơ cấu, sàng lọc và lập danh sách chính thức những người đủ tiêu chuẩn ứng cử đại biểu Quốc hội và Hội đồng nhân dân."
+  },
+  {
+    "ID": 14,
+    "CauHoi": "Thời gian vận động bầu cử có thể kéo dài cho đến ngay sát thời điểm bắt đầu bỏ phiếu.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Pháp luật quy định thời gian vận động bầu cử phải kết thúc trước thời điểm bắt đầu bỏ phiếu 24 giờ. Mọi hoạt động vận động sau thời điểm này đều bị coi là vi phạm pháp luật."
+  },
+  {
+    "ID": 15,
+    "CauHoi": "Quốc hội là cơ quan duy nhất ở Việt Nam có chức năng lập hiến và lập pháp.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Chức năng lập hiến (làm Hiến pháp) và lập pháp (làm Luật) là thẩm quyền hiến định riêng biệt và quan trọng nhất của Quốc hội, không cơ quan nhà nước nào khác có quyền này."
+  },
+  {
+    "ID": 16,
+    "CauHoi": "Chủ tịch nước do cử tri toàn quốc trực tiếp bầu ra theo nguyên tắc phổ thông đầu phiếu.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Chủ tịch nước không do cử tri bầu trực tiếp. Theo Hiến pháp, Chủ tịch nước do Quốc hội bầu ra trong số các đại biểu Quốc hội."
+  },
+  {
+    "ID": 17,
+    "CauHoi": "Ủy ban Thường vụ Quốc hội là cơ quan thường trực của Quốc hội, có quyền ban hành Pháp lệnh.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Ủy ban Thường vụ Quốc hội là cơ quan hoạt động thường trực khi Quốc hội không họp, có thẩm quyền ban hành Pháp lệnh, giải thích Hiến pháp, luật và giám sát các cơ quan chính phủ."
+  },
+  {
+    "ID": 18,
+    "CauHoi": "Các nghị quyết, quyết định của Quốc hội chỉ được thông qua khi có 100% đại biểu có mặt tán thành.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Quốc hội quyết định theo đa số. Luật và nghị quyết chỉ cần quá nửa (>50%) tổng số đại biểu tán thành; trường hợp đặc biệt (như sửa Hiến pháp, bãi nhiệm đại biểu) thì cần ít nhất 2/3 tổng số đại biểu tán thành."
+  },
+  {
+    "ID": 19,
+    "CauHoi": "Đại biểu Quốc hội có quyền miễn trừ, không thể bị bắt, giam giữ hay khởi tố nếu không có sự đồng ý của Quốc hội hoặc Ủy ban Thường vụ Quốc hội.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đại biểu Quốc hội được hưởng quyền miễn trừ về thân thể để yên tâm thực hiện nhiệm vụ. Các cơ quan chức năng không được bắt, giam giữ, khởi tố đại biểu nếu chưa được Quốc hội (hoặc UBTVQH khi QH không họp) đồng ý."
+  },
+  {
+    "ID": 20,
+    "CauHoi": "Chủ tịch nước là người đứng đầu cơ quan hành pháp tại Việt Nam.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Chủ tịch nước là người đứng đầu Nhà nước (Nguyên thủ quốc gia), đại diện cho quốc gia về đối nội, đối ngoại. Chính phủ mới là cơ quan thực hiện quyền hành pháp."
+  },
+  {
+    "ID": 21,
+    "CauHoi": "Trong tình huống khẩn cấp hoặc thời chiến, Chủ tịch nước giữ vai trò là Chủ tịch Hội đồng Quốc phòng và An ninh có quyền thống lĩnh lực lượng vũ trang nhân dân.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Hiến pháp 2013 quy định Chủ tịch nước là người thống lĩnh lực lượng vũ trang nhân dân và giữ chức vụ Chủ tịch Hội đồng Quốc phòng và An ninh."
+  },
+  {
+    "ID": 22,
+    "CauHoi": "Quyền đặc xá là thẩm quyền riêng biệt thuộc về Quốc hội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Quyền đặc xá là quyền hạn đặc biệt thuộc về Chủ tịch nước, thể hiện sự khoan hồng của Nhà nước đối với những người phạm tội đã cải tạo tốt. Quốc hội quyết định đại xá."
+  },
+  {
+    "ID": 23,
+    "CauHoi": "Chính phủ là cơ quan hành chính nhà nước cao nhất, đồng thời là cơ quan chấp hành của Quốc hội.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Điều 94 Hiến pháp 2013, Chính phủ là cơ quan hành chính nhà nước cao nhất của nước CHXHCN Việt Nam, thực hiện quyền hành pháp và là cơ quan chấp hành của Quốc hội."
+  },
+  {
+    "ID": 24,
+    "CauHoi": "Tất cả các thành viên của Chính phủ đều bắt buộc phải là Đại biểu Quốc hội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo quy định, chỉ có Thủ tướng Chính phủ bắt buộc phải được bầu trong số các Đại biểu Quốc hội. Các thành viên khác của Chính phủ (Phó Thủ tướng, Bộ trưởng) không bắt buộc phải là Đại biểu Quốc hội."
+  },
+  {
+    "ID": 25,
+    "CauHoi": "Thủ tướng Chính phủ có quyền đình chỉ thi hành văn bản của Bộ trưởng nếu văn bản đó trái với Hiến pháp và pháp luật.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Thủ tướng có quyền kiểm tra và đình chỉ việc thi hành hoặc bãi bỏ các văn bản của Bộ trưởng, Chủ tịch UBND cấp tỉnh nếu phát hiện có nội dung trái với Hiến pháp, luật và các văn bản cấp trên."
+  },
+  {
+    "ID": 26,
+    "CauHoi": "Tòa án nhân dân vừa có chức năng xét xử, vừa có chức năng thực hành quyền công tố.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tòa án nhân dân là cơ quan xét xử, thực hiện quyền tư pháp. Chức năng thực hành quyền công tố thuộc về Viện kiểm sát nhân dân."
+  },
+  {
+    "ID": 27,
+    "CauHoi": "Trong quá trình xét xử, Thẩm phán và Hội thẩm nhân dân độc lập và chỉ tuân theo pháp luật, không cơ quan nào được can thiệp.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Nguyên tắc Thẩm phán và Hội thẩm xét xử độc lập và chỉ tuân theo pháp luật là nguyên tắc cốt lõi của Tòa án, bảo đảm phán quyết khách quan, không chịu sức ép từ cá nhân hay tổ chức nào."
+  },
+  {
+    "ID": 28,
+    "CauHoi": "Hội thẩm nhân dân không có quyền biểu quyết về bản án, chỉ có quyền đóng góp ý kiến tham khảo cho Thẩm phán.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tại phiên tòa sơ thẩm, Hội thẩm nhân dân có quyền biểu quyết ngang hàng với Thẩm phán. Bản án được thông qua theo nguyên tắc tập thể và quyết định theo đa số."
+  },
+  {
+    "ID": 29,
+    "CauHoi": "Tòa án nhân dân bắt buộc phải xét xử công khai trong tất cả các vụ án không có ngoại lệ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Mặc dù xét xử công khai là nguyên tắc, nhưng trong các trường hợp đặc biệt cần giữ bí mật nhà nước, thuần phong mỹ tục, hoặc để bảo vệ người chưa thành niên, Tòa án có thể xét xử kín."
+  },
+  {
+    "ID": 30,
+    "CauHoi": "Thẩm phán Tòa án nhân dân tối cao do Chủ tịch nước trực tiếp quyết định bổ nhiệm mà không cần qua phê chuẩn của cơ quan nào.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Riêng đối với Thẩm phán TAND tối cao, Chủ tịch nước chỉ ra quyết định bổ nhiệm sau khi đã được Quốc hội phê chuẩn."
+  },
+  {
+    "ID": 31,
+    "CauHoi": "Viện kiểm sát nhân dân tối cao hiện nay không còn chức năng kiểm sát chung (kiểm sát văn bản của Chính phủ, Bộ ngành) như trước đây.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Từ Hiến pháp sửa đổi 2001 và Hiến pháp 2013, chức năng của VKSND đã thu hẹp lại, chỉ tập trung vào thực hành quyền công tố và kiểm sát hoạt động tư pháp. Chức năng kiểm sát chung được giao cho hệ thống Thanh tra."
+  },
+  {
+    "ID": 32,
+    "CauHoi": "Viện kiểm sát nhân dân hoạt động theo nguyên tắc tập trung thống nhất lãnh đạo trong toàn ngành.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đây là nguyên tắc đặc thù của Viện kiểm sát. Viện trưởng cấp dưới phục tùng Viện trưởng cấp trên, và toàn ngành chịu sự lãnh đạo thống nhất của Viện trưởng VKSND tối cao."
+  },
+  {
+    "ID": 33,
+    "CauHoi": "Chủ tịch nước có thẩm quyền bổ nhiệm mọi ngạch Kiểm sát viên trong hệ thống Viện kiểm sát nhân dân.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khác với Tòa án (CTN bổ nhiệm mọi thẩm phán), ở ngành Kiểm sát, Chủ tịch nước chỉ bổ nhiệm Kiểm sát viên VKSND tối cao. Các ngạch còn lại do Viện trưởng VKSND tối cao bổ nhiệm."
+  },
+  {
+    "ID": 34,
+    "CauHoi": "Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương, do nhân dân địa phương bầu ra.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Điều 113 Hiến pháp 2013, Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương, đại diện cho ý chí, nguyện vọng của nhân dân địa phương và do chính nhân dân địa phương bầu ra."
+  },
+  {
+    "ID": 35,
+    "CauHoi": "Ủy ban nhân dân là cơ quan chấp hành của Hội đồng nhân dân cùng cấp, đồng thời là cơ quan hành chính nhà nước ở địa phương.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Điều 114 Hiến pháp 2013, UBND có hai vị trí pháp lý song song: vừa chấp hành các nghị quyết của HĐND cùng cấp, vừa thực hiện chức năng quản lý hành chính nhà nước tại địa phương dưới sự chỉ đạo của cấp trên."
+  },
+  {
+    "ID": 36,
+    "CauHoi": "Luật quy định Ủy ban nhân dân các cấp đều do cử tri tại địa phương bầu trực tiếp ra Chủ tịch Ủy ban.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Chủ tịch và các thành viên khác của Ủy ban nhân dân không do nhân dân bầu trực tiếp mà do Hội đồng nhân dân cùng cấp bầu ra."
+  },
+  {
+    "ID": 37,
+    "CauHoi": "Theo Luật Tổ chức chính quyền địa phương hiện hành (cập nhật đến 2026), hệ thống chính quyền địa phương được thiết kế theo hai cấp chính là cấp tỉnh và cấp xã.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Nghị quyết số 72 năm 2025 đã thiết kế chính quyền địa phương hai cấp gồm chính quyền địa phương cấp tỉnh và chính quyền địa phương cấp xã, phản ánh tư duy quản trị tinh gọn mới."
+  },
+  {
+    "ID": 38,
+    "CauHoi": "Hội đồng nhân dân cấp xã có cơ cấu tổ chức gồm 3 Ban: Kinh tế - Ngân sách, Pháp chế và Văn hóa - Xã hội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Ở cấp xã, để tinh gọn biên chế, HĐND chỉ tổ chức 2 Ban cơ bản là Ban Pháp chế và Ban Kinh tế - Xã hội (gộp chung kinh tế và xã hội)."
+  },
+  {
+    "ID": 39,
+    "CauHoi": "Hoạt động phân quyền cho chính quyền địa phương chỉ duy nhất Quốc hội mới có thẩm quyền thực hiện thông qua luật hoặc nghị quyết.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Quốc hội là cơ quan duy nhất có quyền phân quyền. Hình thức phân quyền bắt buộc phải được thể hiện qua các đạo luật hoặc nghị quyết của Quốc hội để đảm bảo tính pháp lý tối cao."
+  },
+  {
+    "ID": 40,
+    "CauHoi": "Uỷ quyền trong hoạt động của chính quyền địa phương bắt buộc phải thể hiện bằng văn bản quy phạm pháp luật.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Việc ủy quyền bắt buộc phải được thể hiện bằng văn bản (có giới hạn phạm vi, thời gian rõ ràng) nhưng không bắt buộc đó phải là một văn bản quy phạm pháp luật."
+  },
+  {
+    "ID": 41,
+    "CauHoi": "Tòa án nhân dân khu vực là tên gọi mới thay thế cho Tòa án nhân dân cấp huyện kể từ ngày 01/7/2025.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Luật Tổ chức Tòa án nhân dân sửa đổi, từ 01/7/2025, Tòa án nhân dân cấp huyện đổi tên thành Tòa án nhân dân khu vực, đánh dấu việc tổ chức tòa án không còn bó hẹp cứng nhắc theo địa giới hành chính."
+  },
+  {
+    "ID": 42,
+    "CauHoi": "Ủy ban Thẩm phán được tổ chức tại tất cả các cấp tòa án, bao gồm cả cấp Tòa án nhân dân cơ sở/khu vực.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Ủy ban Thẩm phán chỉ được tổ chức từ cấp Tòa án nhân dân tỉnh trở lên. Ở Tòa án cấp cơ sở, do chủ yếu làm nhiệm vụ xét xử sơ thẩm trực tiếp nên không thành lập Ủy ban Thẩm phán."
+  },
+  {
+    "ID": 43,
+    "CauHoi": "Bản án, quyết định của Tòa án sau khi đã có hiệu lực pháp lý bắt buộc mọi cơ quan, tổ chức, cá nhân phải nghiêm chỉnh chấp hành.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đây là đặc điểm của hoạt động xét xử mang tính quyền lực nhà nước. Phán quyết nhân danh Nhà nước có tính cưỡng chế và bắt buộc thi hành."
+  },
+  {
+    "ID": 44,
+    "CauHoi": "Viện kiểm sát nhân dân không có cơ quan điều tra riêng vì mọi hoạt động điều tra đều giao cho lực lượng Công an và Quân đội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Viện kiểm sát nhân dân tối cao có Cơ quan điều tra riêng. Chức năng của cơ quan này là chuyên điều tra các tội phạm xâm phạm hoạt động tư pháp và tội phạm tham nhũng, chức vụ xảy ra trong hoạt động tư pháp."
+  },
+  {
+    "ID": 45,
+    "CauHoi": "Kiểm sát viên có quyền từ chối thi hành mọi chỉ đạo của Viện trưởng nếu cho rằng chỉ đạo đó trái pháp luật.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo nguyên tắc, Kiểm sát viên có quyền bảo lưu ý kiến bằng văn bản nếu thấy chỉ đạo trái luật. Tuy nhiên, nếu Viện trưởng vẫn giữ quyết định, Kiểm sát viên vẫn phải thi hành, nhưng Viện trưởng chịu hoàn toàn trách nhiệm pháp lý."
+  },
+  {
+    "ID": 46,
+    "CauHoi": "Chủ tịch Hội đồng nhân dân các cấp bắt buộc phải là cán bộ hoạt động chuyên trách.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Chủ tịch HĐND có thể hoạt động chuyên trách hoặc kiêm nhiệm. Pháp luật không bắt buộc chức danh Chủ tịch HĐND ở mọi cấp đều phải hoạt động chuyên trách."
+  },
+  {
+    "ID": 47,
+    "CauHoi": "Hiến pháp 1980 của Việt Nam đã áp dụng mô hình nguyên thủ tập thể thông qua việc thiết lập Hội đồng Nhà nước.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Hiến pháp 1980 chịu ảnh hưởng từ mô hình Liên Xô, xóa bỏ chức danh Chủ tịch nước cá nhân và thiết lập Hội đồng Nhà nước là cơ quan hoạt động thường xuyên của Quốc hội, đóng vai trò như 'Chủ tịch tập thể'."
+  },
+  {
+    "ID": 48,
+    "CauHoi": "Quyền bầu cử được tính dựa trên độ tuổi đủ 18 tính đến ngày diễn ra bầu cử đã được công bố.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Luật quy định công dân đủ 18 tuổi có quyền bầu cử. Tuổi được tính chính xác từ ngày, tháng, năm sinh ghi trong giấy khai sinh cho đến ngày bầu cử được công bố chính thức."
+  },
+  {
+    "ID": 49,
+    "CauHoi": "Đại biểu Quốc hội có quyền tự mình đưa ra các chất vấn đối với Chủ tịch nước, Thủ tướng Chính phủ và các Bộ trưởng.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Quyền chất vấn là một trong những quyền hạn quan trọng nhất của Đại biểu Quốc hội, cho phép họ trực tiếp đặt câu hỏi và yêu cầu những người đứng đầu các cơ quan nhà nước trả lời, giải trình về các vấn đề quản lý."
+  },
+  {
+    "ID": 50,
+    "CauHoi": "Hoạt động giám sát của Hội đồng nhân dân cấp tỉnh có thể diễn ra thông qua hình thức xem xét báo cáo công tác của Tòa án nhân dân và Viện kiểm sát nhân dân cùng cấp.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tại địa phương, HĐND giám sát hoạt động của cơ quan tư pháp cùng cấp (TAND, VKSND) để đảm bảo công lý được thực thi đúng pháp luật, thông qua việc xem xét các báo cáo công tác định kỳ hoặc chuyên đề."
+  },
+  {
+    "ID": 51,
+    "CauHoi": "Đối tượng điều chỉnh của ngành Luật Hiến pháp chỉ bao gồm lĩnh vực chính trị và tổ chức bộ máy nhà nước.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Luật Hiến pháp điều chỉnh 3 nhóm quan hệ xã hội lớn không chỉ bao gồm chính trị và tổ chức bộ máy nhà nước mà còn bao trùm cả các quan hệ xã hội cơ bản trong lĩnh vực kinh tế, văn hóa, giáo dục, khoa học, công nghệ, quyền con người và quyền công dân."
+  },
+  {
+    "ID": 52,
+    "CauHoi": "Quy phạm pháp luật Hiến pháp thường thiếu phần chế tài trong cấu trúc.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khác với các ngành luật khác thường có đủ 3 thành phần, quy phạm pháp luật Hiến pháp thường thiếu phần Chế tài. Lý do là Hiến pháp quy định những vấn đề chung nhất, chế tài vi phạm thường được chuyển hóa sang các luật chuyên ngành hoặc thể hiện dưới dạng trách nhiệm chính trị."
+  },
+  {
+    "ID": 53,
+    "CauHoi": "Tất cả các đạo luật do Quốc hội ban hành đều là nguồn của ngành Luật Hiến pháp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Không phải toàn bộ văn bản luật đều là nguồn của Luật Hiến pháp, mà chỉ những văn bản chứa đựng quy phạm điều chỉnh các quan hệ xã hội thuộc đối tượng điều chỉnh của ngành luật này (ví dụ: Luật Tổ chức Quốc hội, Luật Bầu cử...) mới được coi là nguồn."
+  },
+  {
+    "ID": 54,
+    "CauHoi": "Luật Hiến pháp là ngành luật chủ đạo, có hiệu lực pháp lý cao nhất, mọi văn bản quy phạm pháp luật của các ngành luật khác phải phù hợp với quy phạm Luật Hiến pháp.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Luật Hiến pháp đứng ở vị trí trung tâm, là ngành luật cơ bản nhất tạo nguyên tắc chung cho các ngành luật khác. Nó có hiệu lực pháp lý cao nhất, mọi văn bản trái với Hiến pháp đều phải bị bãi bỏ hoặc sửa đổi."
+  },
+  {
+    "ID": 55,
+    "CauHoi": "Việc thông qua Hiến pháp hoặc sửa đổi Hiến pháp chỉ cần quá bán (1/2) tổng số đại biểu Quốc hội biểu quyết tán thành.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Quy trình thông qua hoặc sửa đổi Hiến pháp đòi hỏi đa số phiếu rất cao, phải có ít nhất hai phần ba (2/3) tổng số đại biểu Quốc hội biểu quyết tán thành, khác với các đạo luật thông thường chỉ cần quá bán (1/2)."
+  },
+  {
+    "ID": 56,
+    "CauHoi": "Hiến pháp Hoa Kỳ (1787) là bản Hiến pháp thành văn đầu tiên trên thế giới và hiện vẫn còn hiệu lực.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Hiến pháp Hoa Kỳ (1787) là bản Hiến pháp thành văn đầu tiên trên thế giới vẫn còn hiệu lực đến ngày nay. Bản Hiến pháp này xác lập mô hình Cộng hòa Tổng thống và cơ chế kiểm soát đối trọng."
+  },
+  {
+    "ID": 57,
+    "CauHoi": "Quốc hội có quyền quyết định việc trưng cầu ý dân về Hiến pháp trong trường hợp cần thiết.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Hiến pháp 2013, trong trường hợp cần thiết, Quốc hội có thể quyết định việc trưng cầu ý dân về Hiến pháp. Nếu kết quả đạt tỷ lệ theo luật định, bản Hiến pháp sẽ có giá trị thi hành."
+  },
+  {
+    "ID": 58,
+    "CauHoi": "Cơ chế bảo vệ Hiến pháp tại Việt Nam hiện nay là cơ chế bảo vệ thông qua Tòa án Hiến pháp chuyên trách.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khác với nhiều nước, Việt Nam áp dụng cơ chế bảo vệ Hiến pháp mang tính tổng hợp, phi tập trung. Cơ chế hiện tại mang tính chất giám sát chính trị - pháp lý phối hợp, chưa có cơ quan phán quyết chuyên trách như Tòa án Hiến pháp."
+  },
+  {
+    "ID": 59,
+    "CauHoi": "Hiến pháp năm 1946 là bản Hiến pháp của thời kỳ quá độ lên chủ nghĩa xã hội trên phạm vi cả nước.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Hiến pháp năm 1946 là bản Hiến pháp đầu tiên ra đời sau Cách mạng tháng Tám, đánh dấu chuyển đổi sang thể chế Dân chủ Cộng hòa. Hiến pháp năm 1980 mới là Hiến pháp của thời kỳ quá độ lên chủ nghĩa xã hội trên phạm vi cả nước."
+  },
+  {
+    "ID": 60,
+    "CauHoi": "Quyền con người và quyền công dân là hai khái niệm hoàn toàn đồng nhất trong Luật Hiến pháp Việt Nam.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Hai khái niệm này có sự khác biệt: Quyền con người rộng hơn, dành cho mọi cá nhân (con người nói chung); trong khi quyền công dân hẹp hơn, chỉ dành cho những người có quốc tịch Việt Nam."
+  },
+  {
+    "ID": 61,
+    "CauHoi": "Quyền con người tại Việt Nam là tuyệt đối và không thể bị hạn chế trong bất kỳ hoàn cảnh nào.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Quyền con người không phải là tuyệt đối, nó có thể bị hạn chế theo quy định của luật trong trường hợp cần thiết vì lý do quốc phòng, an ninh quốc gia, trật tự, an toàn xã hội, đạo đức xã hội, sức khỏe của cộng đồng."
+  },
+  {
+    "ID": 62,
+    "CauHoi": "Nhà nước Việt Nam thừa nhận quyền con người là giá trị khách quan, vốn có chứ không phải là sự ban ơn.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo nghĩa vụ công nhận, Nhà nước thừa nhận quyền con người là giá trị khách quan, vốn có, không phải là sự \"ban ơn\" của chính quyền."
+  },
+  {
+    "ID": 63,
+    "CauHoi": "Đảng Cộng sản Việt Nam là một cơ quan quyền lực thuộc bộ máy nhà nước Cộng hòa XHCN Việt Nam.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Đảng Cộng sản Việt Nam là lực lượng lãnh đạo Nhà nước và xã hội. Đảng không phải là một cơ quan trong bộ máy nhà nước nhưng là hạt nhân của hệ thống chính trị."
+  },
+  {
+    "ID": 64,
+    "CauHoi": "Mặt trận Tổ quốc Việt Nam có chức năng thực hiện giám sát và phản biện xã hội đối với hoạt động của Đảng và Nhà nước.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Giám sát và phản biện xã hội đối với hoạt động của Đảng và Nhà nước là một trong những chức năng chủ yếu của Mặt trận Tổ quốc Việt Nam. Đây là công cụ hữu hiệu để kiểm soát quyền lực nhà nước từ phía xã hội."
+  },
+  {
+    "ID": 65,
+    "CauHoi": "Nguyên tắc quyền lực nhà nước tại Việt Nam là phân chia tuyệt đối thành ba quyền độc lập: Lập pháp, Hành pháp và Tư pháp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Nguyên tắc tổ chức quyền lực nhà nước tại Việt Nam là quyền lực nhà nước là thống nhất, không bị chia cắt. Quyền lực có sự phân công, phối hợp và kiểm soát giữa các nhánh để thực hiện nhiệm vụ chuyên môn."
+  },
+  {
+    "ID": 66,
+    "CauHoi": "Nguyên tắc bỏ phiếu trực tiếp cho phép cử tri nhờ người khác bầu hộ nếu quá bận rộn.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Nguyên tắc trực tiếp yêu cầu cử tri phải tự mình đi bầu, trực tiếp bỏ phiếu vào hòm phiếu. Không được nhờ người khác bầu thay, trừ trường hợp khuyết tật hoặc lý do đặc biệt mà luật cho phép hỗ trợ."
+  },
+  {
+    "ID": 67,
+    "CauHoi": "Công dân Việt Nam đủ 18 tuổi trở lên có quyền ứng cử đại biểu Quốc hội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo Điều 27 Hiến pháp 2013, công dân đủ 18 tuổi trở lên có quyền bầu cử. Để có quyền ứng cử, công dân phải đủ 21 tuổi trở lên."
+  },
+  {
+    "ID": 68,
+    "CauHoi": "Người đang bị tước quyền bầu cử theo bản án của Tòa án thì không được ghi tên vào danh sách cử tri.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Điều 30 Luật Bầu cử 2015, người đang bị tước quyền bầu cử theo bản án, quyết định của Tòa án đã có hiệu lực pháp luật là một trong những trường hợp không được ghi tên vào danh sách cử tri."
+  },
+  {
+    "ID": 69,
+    "CauHoi": "Mặt trận Tổ quốc Việt Nam là cơ quan chủ trì quy trình hiệp thương để lựa chọn và lập danh sách người ứng cử.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Quy trình hiệp thương là công đoạn quan trọng nhất để lựa chọn, lập danh sách người ứng cử và quy trình này do Mặt trận Tổ quốc Việt Nam chủ trì qua 3 bước."
+  },
+  {
+    "ID": 70,
+    "CauHoi": "Thời gian vận động bầu cử có thể kéo dài cho đến ngay sát thời điểm bắt đầu bỏ phiếu.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Thời gian vận động bầu cử bắt buộc phải kết thúc trước thời điểm bắt đầu bỏ phiếu 24 giờ. Mọi hoạt động vận động sau thời điểm này đều bị coi là vi phạm pháp luật."
+  },
+  {
+    "ID": 71,
+    "CauHoi": "Quốc hội là cơ quan duy nhất có quyền quyết định nhân sự cấp cao nhất của bộ máy nhà nước như Chủ tịch nước, Thủ tướng Chính phủ.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Quốc hội là cơ quan quyền lực nhà nước cao nhất, thực hiện quyền nhân sự thông qua việc bầu, miễn nhiệm các chức danh lãnh đạo chủ chốt của Nhà nước bằng hình thức bỏ phiếu kín."
+  },
+  {
+    "ID": 72,
+    "CauHoi": "Chức năng lập hiến và lập pháp là chức năng độc quyền của Quốc hội.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Lập hiến và lập pháp là chức năng quan trọng nhất của Quốc hội, Quốc hội là cơ quan duy nhất có quyền ban hành Hiến pháp và các đạo luật."
+  },
+  {
+    "ID": 73,
+    "CauHoi": "Luật và các nghị quyết của Quốc hội bắt buộc phải được 100% đại biểu biểu quyết tán thành mới có giá trị pháp lý.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo nguyên tắc quyết định theo đa số, luật và nghị quyết của Quốc hội chỉ cần được quá nửa (>50%) tổng số đại biểu biểu quyết tán thành là có giá trị pháp lý (trừ trường hợp đặc biệt cần 2/3)."
+  },
+  {
+    "ID": 74,
+    "CauHoi": "Đại biểu Quốc hội có quyền miễn trừ về thân thể, không được bắt, giam giữ hay khởi tố nếu không có sự đồng ý của Quốc hội hoặc Ủy ban Thường vụ Quốc hội.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đây là đặc quyền miễn trừ về thân thể nhằm giúp Đại biểu Quốc hội yên tâm thực hiện nhiệm vụ. Các cơ quan chức năng không được bắt, giam giữ, khởi tố đại biểu nếu không có sự đồng ý của Quốc hội (hoặc UBTVQH khi Quốc hội không họp)."
+  },
+  {
+    "ID": 75,
+    "CauHoi": "Chủ tịch nước là người đứng đầu cơ quan hành pháp của nước Cộng hòa XHCN Việt Nam.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Chủ tịch nước là người đứng đầu Nhà nước, thay mặt nước về đối nội và đối ngoại. Chính phủ mới là cơ quan hành chính nhà nước cao nhất và thực hiện quyền hành pháp."
+  },
+  {
+    "ID": 76,
+    "CauHoi": "Chủ tịch nước có thẩm quyền quyết định đặc xá.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Quyền đặc xá là một quyền riêng biệt của Chủ tịch nước, thể hiện sự khoan hồng của Nhà nước đối với những người phạm tội đã cải tạo tốt."
+  },
+  {
+    "ID": 77,
+    "CauHoi": "Hiến pháp năm 1980 đã thiết lập Hội đồng Nhà nước đóng vai trò như \"Chủ tịch tập thể\" thay cho chế độ Chủ tịch nước cá nhân.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Hiến pháp 1980 xóa bỏ chế độ Chủ tịch nước cá nhân và thiết lập Hội đồng Nhà nước, đây là cơ quan hoạt động thường xuyên của Quốc hội và đồng thời là Chủ tịch tập thể của nước."
+  },
+  {
+    "ID": 78,
+    "CauHoi": "Chính phủ vừa là cơ quan hành chính nhà nước cao nhất, vừa là cơ quan thực hiện quyền hành pháp và là cơ quan chấp hành của Quốc hội.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Hiến pháp 2013 quy định Chính phủ có ba vị trí pháp lý: là cơ quan hành chính nhà nước cao nhất, là cơ quan thực hiện quyền hành pháp và là cơ quan chấp hành của Quốc hội."
+  },
+  {
+    "ID": 79,
+    "CauHoi": "Tất cả các thành viên của Chính phủ đều bắt buộc phải là Đại biểu Quốc hội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo cơ cấu nhân sự của Chính phủ quy định trong Hiến pháp 2013, chỉ có Thủ tướng Chính phủ mới bắt buộc là Đại biểu Quốc hội. Các thành viên khác như Phó Thủ tướng, Bộ trưởng không bắt buộc phải là Đại biểu Quốc hội."
+  },
+  {
+    "ID": 80,
+    "CauHoi": "Thủ tướng Chính phủ có quyền đình chỉ việc thi hành hoặc bãi bỏ văn bản của Bộ trưởng nếu trái với Hiến pháp và pháp luật.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Trong hoạt động điều hành cá nhân, Thủ tướng có quyền đình chỉ việc thi hành hoặc bãi bỏ văn bản của Bộ trưởng, UBND cấp tỉnh nếu phát hiện văn bản đó trái với Hiến pháp và pháp luật."
+  },
+  {
+    "ID": 81,
+    "CauHoi": "Trong Chính phủ, mọi thành viên đều phải chịu trách nhiệm liên đới về quyết định của tập thể, kể cả khi cá nhân đó phản đối quyết định.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo nguyên tắc làm việc tập thể, một khi quyết định đã được đa số thông qua thì nó trở thành quyết định của tập thể và mọi thành viên đều phải chịu trách nhiệm liên đới."
+  },
+  {
+    "ID": 82,
+    "CauHoi": "Chức năng xét xử được thực hiện bởi Tòa án nhân dân và Viện kiểm sát nhân dân.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Chức năng xét xử là chức năng duy nhất và độc quyền của Tòa án nhân dân, không cơ quan nào khác (bao gồm cả Viện kiểm sát) được quyền xét xử."
+  },
+  {
+    "ID": 83,
+    "CauHoi": "Tại Tòa án, Hội thẩm nhân dân có quyền biểu quyết bản án ngang quyền với Thẩm phán.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo nguyên tắc có Hội thẩm tham gia xét xử, khi biểu quyết bản án tại phiên tòa sơ thẩm, Hội thẩm nhân dân ngang quyền với Thẩm phán và bản án được quyết định theo đa số."
+  },
+  {
+    "ID": 84,
+    "CauHoi": "Mọi vụ án đều bắt buộc phải xét xử công khai, không có bất kỳ ngoại lệ nào.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Mặc dù xét xử công khai là nguyên tắc, nhưng trong các trường hợp đặc biệt cần giữ bí mật nhà nước, thuần phong mỹ tục hoặc để bảo vệ người dưới 18 tuổi thì Tòa án có thể không xét xử công khai."
+  },
+  {
+    "ID": 85,
+    "CauHoi": "Chủ tịch nước có thẩm quyền trực tiếp quyết định bổ nhiệm mọi ngạch Thẩm phán mà không cần sự phê chuẩn của cơ quan nào.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Mặc dù Chủ tịch nước có thẩm quyền bổ nhiệm mọi ngạch Thẩm phán, nhưng riêng đối với ngạch Thẩm phán TAND tối cao thì bắt buộc phải được Quốc hội phê chuẩn trước khi Chủ tịch nước ra quyết định bổ nhiệm."
+  },
+  {
+    "ID": 86,
+    "CauHoi": "Hội thẩm nhân dân do cơ quan đại biểu dân cử ở địa phương bầu ra chứ không phải được bổ nhiệm như Thẩm phán.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khác với Thẩm phán được bổ nhiệm, Hội thẩm nhân dân do Hội đồng nhân dân cấp tỉnh hoặc cấp huyện bầu ra tại kỳ họp HĐND."
+  },
+  {
+    "ID": 87,
+    "CauHoi": "Từ tháng 7 năm 2025, Tòa án nhân dân cấp huyện được đổi tên thành Tòa án nhân dân khu vực.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Luật Tổ chức Tòa án nhân dân sửa đổi, từ ngày 01/7/2025, Tòa án nhân dân cấp huyện chính thức đổi tên thành Tòa án nhân dân khu vực và không còn tổ chức cứng nhắc theo đơn vị hành chính cấp huyện."
+  },
+  {
+    "ID": 88,
+    "CauHoi": "Chánh án Tòa án nhân dân tối cao do Quốc hội bầu, miễn nhiệm, bãi nhiệm.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Trong mối quan hệ với Quốc hội, Quốc hội có thẩm quyền bầu, miễn nhiệm, bãi nhiệm Chánh án Tòa án nhân dân tối cao."
+  },
+  {
+    "ID": 89,
+    "CauHoi": "Viện kiểm sát nhân dân có hai chức năng cốt lõi là thực hành quyền công tố và kiểm sát hoạt động tư pháp.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Điều 107 Hiến pháp 2013, Viện kiểm sát nhân dân có hai chức năng cốt lõi là thực hành quyền công tố và kiểm sát hoạt động tư pháp."
+  },
+  {
+    "ID": 90,
+    "CauHoi": "Chủ tịch nước trực tiếp bổ nhiệm tất cả các ngạch Kiểm sát viên trong hệ thống Viện kiểm sát nhân dân.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khác với Tòa án, ở ngành Kiểm sát, Chủ tịch nước chỉ bổ nhiệm Kiểm sát viên VKSND tối cao. Các ngạch còn lại (Cao cấp, Trung cấp, Sơ cấp) do Viện trưởng VKSND tối cao bổ nhiệm."
+  },
+  {
+    "ID": 91,
+    "CauHoi": "Viện kiểm sát nhân dân hoạt động theo nguyên tắc tập trung thống nhất lãnh đạo trong toàn ngành.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đây là nguyên tắc đặc thù của Viện kiểm sát, theo đó Viện trưởng cấp dưới chịu sự lãnh đạo của Viện trưởng cấp trên, và toàn ngành chịu sự lãnh đạo thống nhất của Viện trưởng VKSND tối cao."
+  },
+  {
+    "ID": 92,
+    "CauHoi": "Cơ quan điều tra của Viện kiểm sát nhân dân tối cao có thẩm quyền điều tra tất cả các loại tội phạm hình sự.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Cơ quan điều tra của VKSND tối cao chỉ có thẩm quyền chuyên điều tra tội phạm xâm phạm hoạt động tư pháp và tội phạm về tham nhũng, chức vụ xảy ra trong hoạt động tư pháp."
+  },
+  {
+    "ID": 93,
+    "CauHoi": "Chính quyền địa phương hoạt động độc lập hoàn toàn, không phụ thuộc vào chính quyền trung ương.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Chính quyền địa phương không phải là chính quyền độc lập tách biệt mà là một bộ phận hợp thành chính quyền nhà nước thống nhất. Chính quyền địa phương phải chấp hành các quy định, quyết định của chính quyền trung ương."
+  },
+  {
+    "ID": 94,
+    "CauHoi": "Quốc hội là cơ quan duy nhất có thẩm quyền thực hiện phân quyền cho chính quyền địa phương.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo nguyên tắc phân định thẩm quyền, Quốc hội là chủ thể duy nhất có quyền phân quyền cho chính quyền địa phương thông qua hình thức ban hành luật hoặc nghị quyết."
+  },
+  {
+    "ID": 95,
+    "CauHoi": "Hoạt động ủy quyền của chính quyền địa phương bắt buộc phải thể hiện dưới dạng văn bản quy phạm pháp luật.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Việc ủy quyền phải được thể hiện trong văn bản (có giới hạn phạm vi, thời gian rõ ràng) nhưng pháp luật không bắt buộc đó phải là một văn bản quy phạm pháp luật."
+  },
+  {
+    "ID": 96,
+    "CauHoi": "Hội đồng nhân dân cấp xã hiện nay có ba Ban chuyên môn là Ban Pháp chế, Ban Kinh tế - Ngân sách và Ban Văn hóa - Xã hội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Ở cấp xã, cơ cấu bộ máy được tinh giản. Các Ban của HĐND xã chỉ bao gồm 02 Ban cơ bản là Ban Pháp chế và Ban Kinh tế - Xã hội."
+  },
+  {
+    "ID": 97,
+    "CauHoi": "Hội đồng nhân dân được xác định là cơ quan quyền lực nhà nước ở địa phương.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Điều 113 Hiến pháp 2013, Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương, do nhân dân địa phương bầu ra và nhận ủy quyền trực tiếp từ nhân dân để thực hiện quyền lực nhà nước."
+  },
+  {
+    "ID": 98,
+    "CauHoi": "Lấy phiếu tín nhiệm, bỏ phiếu tín nhiệm đối với chức danh do mình bầu ra là một trong những thẩm quyền của Hội đồng nhân dân.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Lấy phiếu tín nhiệm, bỏ phiếu tín nhiệm đối với những người giữ chức vụ do HĐND bầu là quyền lực tối cao của HĐND để kiểm soát nhân sự địa phương."
+  },
+  {
+    "ID": 99,
+    "CauHoi": "Ủy ban nhân dân là cơ quan hành chính nhà nước ở địa phương và do nhân dân trực tiếp bầu ra.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Ủy ban nhân dân là cơ quan hành chính nhà nước ở địa phương, tuy nhiên không do nhân dân trực tiếp bầu ra mà do Hội đồng nhân dân cùng cấp bầu ra."
+  },
+  {
+    "ID": 100,
+    "CauHoi": "Hội đồng nhân dân không có quyền bãi nhiệm các thành viên của Ủy ban nhân dân.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Hội đồng nhân dân không những có quyền hình thành nên Ủy ban nhân dân mà còn có quyền bãi nhiệm, miễn nhiệm các thành viên của Ủy ban nhân dân cùng cấp do mình bầu ra."
+  },
+  {
+    "ID": 101,
+    "CauHoi": "Đối tượng điều chỉnh của ngành Luật Hiến pháp chỉ bao gồm lĩnh vực chính trị và tổ chức bộ máy nhà nước.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Luật Hiến pháp điều chỉnh 3 nhóm quan hệ xã hội lớn không chỉ bao gồm chính trị và tổ chức bộ máy nhà nước mà còn bao trùm cả các quan hệ xã hội cơ bản trong lĩnh vực kinh tế, văn hóa, giáo dục, khoa học, công nghệ, quyền con người và quyền công dân."
+  },
+  {
+    "ID": 102,
+    "CauHoi": "Quy phạm pháp luật Hiến pháp thường thiếu phần chế tài trong cấu trúc.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khác với các ngành luật khác thường có đủ 3 thành phần, quy phạm pháp luật Hiến pháp thường thiếu phần Chế tài. Lý do là Hiến pháp quy định những vấn đề chung nhất, chế tài vi phạm thường được chuyển hóa sang các luật chuyên ngành hoặc thể hiện dưới dạng trách nhiệm chính trị."
+  },
+  {
+    "ID": 103,
+    "CauHoi": "Tất cả các đạo luật do Quốc hội ban hành đều là nguồn của ngành Luật Hiến pháp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Không phải toàn bộ văn bản luật đều là nguồn của Luật Hiến pháp, mà chỉ những văn bản chứa đựng quy phạm điều chỉnh các quan hệ xã hội thuộc đối tượng điều chỉnh của ngành luật này (ví dụ: Luật Tổ chức Quốc hội, Luật Bầu cử...) mới được coi là nguồn."
+  },
+  {
+    "ID": 104,
+    "CauHoi": "Luật Hiến pháp là ngành luật chủ đạo, có hiệu lực pháp lý cao nhất, mọi văn bản quy phạm pháp luật của các ngành luật khác phải phù hợp với quy phạm Luật Hiến pháp.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Luật Hiến pháp đứng ở vị trí trung tâm, là ngành luật cơ bản nhất tạo nguyên tắc chung cho các ngành luật khác. Nó có hiệu lực pháp lý cao nhất, mọi văn bản trái với Hiến pháp đều phải bị bãi bỏ hoặc sửa đổi."
+  },
+  {
+    "ID": 105,
+    "CauHoi": "Việc thông qua Hiến pháp hoặc sửa đổi Hiến pháp chỉ cần quá bán (1/2) tổng số đại biểu Quốc hội biểu quyết tán thành.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Quy trình thông qua hoặc sửa đổi Hiến pháp đòi hỏi đa số phiếu rất cao, phải có ít nhất hai phần ba (2/3) tổng số đại biểu Quốc hội biểu quyết tán thành, khác với các đạo luật thông thường chỉ cần quá bán (1/2)."
+  },
+  {
+    "ID": 106,
+    "CauHoi": "Hiến pháp Hoa Kỳ (1787) là bản Hiến pháp thành văn đầu tiên trên thế giới và hiện vẫn còn hiệu lực.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Hiến pháp Hoa Kỳ (1787) là bản Hiến pháp thành văn đầu tiên trên thế giới vẫn còn hiệu lực đến ngày nay. Bản Hiến pháp này xác lập mô hình Cộng hòa Tổng thống và cơ chế kiểm soát đối trọng."
+  },
+  {
+    "ID": 107,
+    "CauHoi": "Quốc hội có quyền quyết định việc trưng cầu ý dân về Hiến pháp trong trường hợp cần thiết.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Hiến pháp 2013, trong trường hợp cần thiết, Quốc hội có thể quyết định việc trưng cầu ý dân về Hiến pháp. Nếu kết quả đạt tỷ lệ theo luật định, bản Hiến pháp sẽ có giá trị thi hành."
+  },
+  {
+    "ID": 108,
+    "CauHoi": "Cơ chế bảo vệ Hiến pháp tại Việt Nam hiện nay là cơ chế bảo vệ thông qua Tòa án Hiến pháp chuyên trách.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khác với nhiều nước, Việt Nam áp dụng cơ chế bảo vệ Hiến pháp mang tính tổng hợp, phi tập trung. Cơ chế hiện tại mang tính chất giám sát chính trị - pháp lý phối hợp, chưa có cơ quan phán quyết chuyên trách như Tòa án Hiến pháp."
+  },
+  {
+    "ID": 109,
+    "CauHoi": "Hiến pháp năm 1946 là bản Hiến pháp của thời kỳ quá độ lên chủ nghĩa xã hội trên phạm vi cả nước.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Hiến pháp năm 1946 là bản Hiến pháp đầu tiên ra đời sau Cách mạng tháng Tám, đánh dấu chuyển đổi sang thể chế Dân chủ Cộng hòa. Hiến pháp năm 1980 mới là Hiến pháp của thời kỳ quá độ lên chủ nghĩa xã hội trên phạm vi cả nước."
+  },
+  {
+    "ID": 110,
+    "CauHoi": "Quyền con người và quyền công dân là hai khái niệm hoàn toàn đồng nhất trong Luật Hiến pháp Việt Nam.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Hai khái niệm này có sự khác biệt: Quyền con người rộng hơn, dành cho mọi cá nhân (con người nói chung); trong khi quyền công dân hẹp hơn, chỉ dành cho những người có quốc tịch Việt Nam."
+  },
+  {
+    "ID": 111,
+    "CauHoi": "Quyền con người tại Việt Nam là tuyệt đối và không thể bị hạn chế trong bất kỳ hoàn cảnh nào.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Quyền con người không phải là tuyệt đối, nó có thể bị hạn chế theo quy định của luật trong trường hợp cần thiết vì lý do quốc phòng, an ninh quốc gia, trật tự, an toàn xã hội, đạo đức xã hội, sức khỏe của cộng đồng."
+  },
+  {
+    "ID": 112,
+    "CauHoi": "Nhà nước Việt Nam thừa nhận quyền con người là giá trị khách quan, vốn có chứ không phải là sự ban ơn.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo nghĩa vụ công nhận, Nhà nước thừa nhận quyền con người là giá trị khách quan, vốn có, không phải là sự \"ban ơn\" của chính quyền."
+  },
+  {
+    "ID": 113,
+    "CauHoi": "Đảng Cộng sản Việt Nam là một cơ quan quyền lực thuộc bộ máy nhà nước Cộng hòa XHCN Việt Nam.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Đảng Cộng sản Việt Nam là lực lượng lãnh đạo Nhà nước và xã hội. Đảng không phải là một cơ quan trong bộ máy nhà nước nhưng là hạt nhân của hệ thống chính trị."
+  },
+  {
+    "ID": 114,
+    "CauHoi": "Mặt trận Tổ quốc Việt Nam có chức năng thực hiện giám sát và phản biện xã hội đối với hoạt động của Đảng và Nhà nước.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Giám sát và phản biện xã hội đối với hoạt động của Đảng và Nhà nước là một trong những chức năng chủ yếu của Mặt trận Tổ quốc Việt Nam. Đây là công cụ hữu hiệu để kiểm soát quyền lực nhà nước từ phía xã hội."
+  },
+  {
+    "ID": 115,
+    "CauHoi": "Nguyên tắc quyền lực nhà nước tại Việt Nam là phân chia tuyệt đối thành ba quyền độc lập: Lập pháp, Hành pháp và Tư pháp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Nguyên tắc tổ chức quyền lực nhà nước tại Việt Nam là quyền lực nhà nước là thống nhất, không bị chia cắt. Quyền lực có sự phân công, phối hợp và kiểm soát giữa các nhánh để thực hiện nhiệm vụ chuyên môn."
+  },
+  {
+    "ID": 116,
+    "CauHoi": "Nguyên tắc bỏ phiếu trực tiếp cho phép cử tri nhờ người khác bầu hộ nếu quá bận rộn.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Nguyên tắc trực tiếp yêu cầu cử tri phải tự mình đi bầu, trực tiếp bỏ phiếu vào hòm phiếu. Không được nhờ người khác bầu thay, trừ trường hợp khuyết tật hoặc lý do đặc biệt mà luật cho phép hỗ trợ."
+  },
+  {
+    "ID": 117,
+    "CauHoi": "Công dân Việt Nam đủ 18 tuổi trở lên có quyền ứng cử đại biểu Quốc hội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo Điều 27 Hiến pháp 2013, công dân đủ 18 tuổi trở lên có quyền bầu cử. Để có quyền ứng cử, công dân phải đủ 21 tuổi trở lên."
+  },
+  {
+    "ID": 118,
+    "CauHoi": "Người đang bị tước quyền bầu cử theo bản án của Tòa án thì không được ghi tên vào danh sách cử tri.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Điều 30 Luật Bầu cử 2015, người đang bị tước quyền bầu cử theo bản án, quyết định của Tòa án đã có hiệu lực pháp luật là một trong những trường hợp không được ghi tên vào danh sách cử tri."
+  },
+  {
+    "ID": 119,
+    "CauHoi": "Mặt trận Tổ quốc Việt Nam là cơ quan chủ trì quy trình hiệp thương để lựa chọn và lập danh sách người ứng cử.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Quy trình hiệp thương là công đoạn quan trọng nhất để lựa chọn, lập danh sách người ứng cử và quy trình này do Mặt trận Tổ quốc Việt Nam chủ trì qua 3 bước."
+  },
+  {
+    "ID": 120,
+    "CauHoi": "Thời gian vận động bầu cử có thể kéo dài cho đến ngay sát thời điểm bắt đầu bỏ phiếu.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Thời gian vận động bầu cử bắt buộc phải kết thúc trước thời điểm bắt đầu bỏ phiếu 24 giờ. Mọi hoạt động vận động sau thời điểm này đều bị coi là vi phạm pháp luật."
+  },
+  {
+    "ID": 121,
+    "CauHoi": "Quốc hội là cơ quan duy nhất có quyền quyết định nhân sự cấp cao nhất của bộ máy nhà nước như Chủ tịch nước, Thủ tướng Chính phủ.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Quốc hội là cơ quan quyền lực nhà nước cao nhất, thực hiện quyền nhân sự thông qua việc bầu, miễn nhiệm các chức danh lãnh đạo chủ chốt của Nhà nước bằng hình thức bỏ phiếu kín."
+  },
+  {
+    "ID": 122,
+    "CauHoi": "Chức năng lập hiến và lập pháp là chức năng độc quyền của Quốc hội.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Lập hiến và lập pháp là chức năng quan trọng nhất của Quốc hội, Quốc hội là cơ quan duy nhất có quyền ban hành Hiến pháp và các đạo luật."
+  },
+  {
+    "ID": 123,
+    "CauHoi": "Luật và các nghị quyết của Quốc hội bắt buộc phải được 100% đại biểu biểu quyết tán thành mới có giá trị pháp lý.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo nguyên tắc quyết định theo đa số, luật và nghị quyết của Quốc hội chỉ cần được quá nửa (>50%) tổng số đại biểu biểu quyết tán thành là có giá trị pháp lý (trừ trường hợp đặc biệt cần 2/3)."
+  },
+  {
+    "ID": 124,
+    "CauHoi": "Đại biểu Quốc hội có quyền miễn trừ về thân thể, không được bắt, giam giữ hay khởi tố nếu không có sự đồng ý của Quốc hội hoặc Ủy ban Thường vụ Quốc hội.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đây là đặc quyền miễn trừ về thân thể nhằm giúp Đại biểu Quốc hội yên tâm thực hiện nhiệm vụ. Các cơ quan chức năng không được bắt, giam giữ, khởi tố đại biểu nếu không có sự đồng ý của Quốc hội (hoặc UBTVQH khi Quốc hội không họp)."
+  },
+  {
+    "ID": 125,
+    "CauHoi": "Chủ tịch nước là người đứng đầu cơ quan hành pháp của nước Cộng hòa XHCN Việt Nam.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Chủ tịch nước là người đứng đầu Nhà nước, thay mặt nước về đối nội và đối ngoại. Chính phủ mới là cơ quan hành chính nhà nước cao nhất và thực hiện quyền hành pháp."
+  },
+  {
+    "ID": 126,
+    "CauHoi": "Chủ tịch nước có thẩm quyền quyết định đặc xá.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Quyền đặc xá là một quyền riêng biệt của Chủ tịch nước, thể hiện sự khoan hồng của Nhà nước đối với những người phạm tội đã cải tạo tốt."
+  },
+  {
+    "ID": 127,
+    "CauHoi": "Hiến pháp năm 1980 đã thiết lập Hội đồng Nhà nước đóng vai trò như \"Chủ tịch tập thể\" thay cho chế độ Chủ tịch nước cá nhân.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Hiến pháp 1980 xóa bỏ chế độ Chủ tịch nước cá nhân và thiết lập Hội đồng Nhà nước, đây là cơ quan hoạt động thường xuyên của Quốc hội và đồng thời là Chủ tịch tập thể của nước."
+  },
+  {
+    "ID": 128,
+    "CauHoi": "Chính phủ vừa là cơ quan hành chính nhà nước cao nhất, vừa là cơ quan thực hiện quyền hành pháp và là cơ quan chấp hành của Quốc hội.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Hiến pháp 2013 quy định Chính phủ có ba vị trí pháp lý: là cơ quan hành chính nhà nước cao nhất, là cơ quan thực hiện quyền hành pháp và là cơ quan chấp hành của Quốc hội."
+  },
+  {
+    "ID": 129,
+    "CauHoi": "Tất cả các thành viên của Chính phủ đều bắt buộc phải là Đại biểu Quốc hội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo cơ cấu nhân sự của Chính phủ quy định trong Hiến pháp 2013, chỉ có Thủ tướng Chính phủ mới bắt buộc là Đại biểu Quốc hội. Các thành viên khác như Phó Thủ tướng, Bộ trưởng không bắt buộc phải là Đại biểu Quốc hội."
+  },
+  {
+    "ID": 130,
+    "CauHoi": "Thủ tướng Chính phủ có quyền đình chỉ việc thi hành hoặc bãi bỏ văn bản của Bộ trưởng nếu trái với Hiến pháp và pháp luật.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Trong hoạt động điều hành cá nhân, Thủ tướng có quyền đình chỉ việc thi hành hoặc bãi bỏ văn bản của Bộ trưởng, UBND cấp tỉnh nếu phát hiện văn bản đó trái với Hiến pháp và pháp luật."
+  },
+  {
+    "ID": 131,
+    "CauHoi": "Trong Chính phủ, mọi thành viên đều phải chịu trách nhiệm liên đới về quyết định của tập thể, kể cả khi cá nhân đó phản đối quyết định.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo nguyên tắc làm việc tập thể, một khi quyết định đã được đa số thông qua thì nó trở thành quyết định của tập thể và mọi thành viên đều phải chịu trách nhiệm liên đới."
+  },
+  {
+    "ID": 132,
+    "CauHoi": "Chức năng xét xử được thực hiện bởi Tòa án nhân dân và Viện kiểm sát nhân dân.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Chức năng xét xử là chức năng duy nhất và độc quyền của Tòa án nhân dân, không cơ quan nào khác (bao gồm cả Viện kiểm sát) được quyền xét xử."
+  },
+  {
+    "ID": 133,
+    "CauHoi": "Tại Tòa án, Hội thẩm nhân dân có quyền biểu quyết bản án ngang quyền với Thẩm phán.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo nguyên tắc có Hội thẩm tham gia xét xử, khi biểu quyết bản án tại phiên tòa sơ thẩm, Hội thẩm nhân dân ngang quyền với Thẩm phán và bản án được quyết định theo đa số."
+  },
+  {
+    "ID": 134,
+    "CauHoi": "Mọi vụ án đều bắt buộc phải xét xử công khai, không có bất kỳ ngoại lệ nào.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Mặc dù xét xử công khai là nguyên tắc, nhưng trong các trường hợp đặc biệt cần giữ bí mật nhà nước, thuần phong mỹ tục hoặc để bảo vệ người dưới 18 tuổi thì Tòa án có thể không xét xử công khai."
+  },
+  {
+    "ID": 135,
+    "CauHoi": "Chủ tịch nước có thẩm quyền trực tiếp quyết định bổ nhiệm mọi ngạch Thẩm phán mà không cần sự phê chuẩn của cơ quan nào.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Mặc dù Chủ tịch nước có thẩm quyền bổ nhiệm mọi ngạch Thẩm phán, nhưng riêng đối với ngạch Thẩm phán TAND tối cao thì bắt buộc phải được Quốc hội phê chuẩn trước khi Chủ tịch nước ra quyết định bổ nhiệm."
+  },
+  {
+    "ID": 136,
+    "CauHoi": "Hội thẩm nhân dân do cơ quan đại biểu dân cử ở địa phương bầu ra chứ không phải được bổ nhiệm như Thẩm phán.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khác với Thẩm phán được bổ nhiệm, Hội thẩm nhân dân do Hội đồng nhân dân cấp tỉnh hoặc cấp huyện bầu ra tại kỳ họp HĐND."
+  },
+  {
+    "ID": 137,
+    "CauHoi": "Từ tháng 7 năm 2025, Tòa án nhân dân cấp huyện được đổi tên thành Tòa án nhân dân khu vực.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Luật Tổ chức Tòa án nhân dân sửa đổi, từ ngày 01/7/2025, Tòa án nhân dân cấp huyện chính thức đổi tên thành Tòa án nhân dân khu vực và không còn tổ chức cứng nhắc theo đơn vị hành chính cấp huyện."
+  },
+  {
+    "ID": 138,
+    "CauHoi": "Chánh án Tòa án nhân dân tối cao do Quốc hội bầu, miễn nhiệm, bãi nhiệm.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Trong mối quan hệ với Quốc hội, Quốc hội có thẩm quyền bầu, miễn nhiệm, bãi nhiệm Chánh án Tòa án nhân dân tối cao."
+  },
+  {
+    "ID": 139,
+    "CauHoi": "Viện kiểm sát nhân dân có hai chức năng cốt lõi là thực hành quyền công tố và kiểm sát hoạt động tư pháp.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Điều 107 Hiến pháp 2013, Viện kiểm sát nhân dân có hai chức năng cốt lõi là thực hành quyền công tố và kiểm sát hoạt động tư pháp."
+  },
+  {
+    "ID": 140,
+    "CauHoi": "Chủ tịch nước trực tiếp bổ nhiệm tất cả các ngạch Kiểm sát viên trong hệ thống Viện kiểm sát nhân dân.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khác với Tòa án, ở ngành Kiểm sát, Chủ tịch nước chỉ bổ nhiệm Kiểm sát viên VKSND tối cao. Các ngạch còn lại (Cao cấp, Trung cấp, Sơ cấp) do Viện trưởng VKSND tối cao bổ nhiệm."
+  },
+  {
+    "ID": 141,
+    "CauHoi": "Viện kiểm sát nhân dân hoạt động theo nguyên tắc tập trung thống nhất lãnh đạo trong toàn ngành.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đây là nguyên tắc đặc thù của Viện kiểm sát, theo đó Viện trưởng cấp dưới chịu sự lãnh đạo của Viện trưởng cấp trên, và toàn ngành chịu sự lãnh đạo thống nhất của Viện trưởng VKSND tối cao."
+  },
+  {
+    "ID": 142,
+    "CauHoi": "Cơ quan điều tra của Viện kiểm sát nhân dân tối cao có thẩm quyền điều tra tất cả các loại tội phạm hình sự.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Cơ quan điều tra của VKSND tối cao chỉ có thẩm quyền chuyên điều tra tội phạm xâm phạm hoạt động tư pháp và tội phạm về tham nhũng, chức vụ xảy ra trong hoạt động tư pháp."
+  },
+  {
+    "ID": 143,
+    "CauHoi": "Chính quyền địa phương hoạt động độc lập hoàn toàn, không phụ thuộc vào chính quyền trung ương.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Chính quyền địa phương không phải là chính quyền độc lập tách biệt mà là một bộ phận hợp thành chính quyền nhà nước thống nhất. Chính quyền địa phương phải chấp hành các quy định, quyết định của chính quyền trung ương."
+  },
+  {
+    "ID": 144,
+    "CauHoi": "Quốc hội là cơ quan duy nhất có thẩm quyền thực hiện phân quyền cho chính quyền địa phương.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo nguyên tắc phân định thẩm quyền, Quốc hội là chủ thể duy nhất có quyền phân quyền cho chính quyền địa phương thông qua hình thức ban hành luật hoặc nghị quyết."
+  },
+  {
+    "ID": 145,
+    "CauHoi": "Hoạt động ủy quyền của chính quyền địa phương bắt buộc phải thể hiện dưới dạng văn bản quy phạm pháp luật.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Việc ủy quyền phải được thể hiện trong văn bản (có giới hạn phạm vi, thời gian rõ ràng) nhưng pháp luật không bắt buộc đó phải là một văn bản quy phạm pháp luật."
+  },
+  {
+    "ID": 146,
+    "CauHoi": "Hội đồng nhân dân cấp xã hiện nay có ba Ban chuyên môn là Ban Pháp chế, Ban Kinh tế - Ngân sách và Ban Văn hóa - Xã hội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Ở cấp xã, cơ cấu bộ máy được tinh giản. Các Ban của HĐND xã chỉ bao gồm 02 Ban cơ bản là Ban Pháp chế và Ban Kinh tế - Xã hội."
+  },
+  {
+    "ID": 147,
+    "CauHoi": "Hội đồng nhân dân được xác định là cơ quan quyền lực nhà nước ở địa phương.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Điều 113 Hiến pháp 2013, Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương, do nhân dân địa phương bầu ra và nhận ủy quyền trực tiếp từ nhân dân để thực hiện quyền lực nhà nước."
+  },
+  {
+    "ID": 148,
+    "CauHoi": "Lấy phiếu tín nhiệm, bỏ phiếu tín nhiệm đối với chức danh do mình bầu ra là một trong những thẩm quyền của Hội đồng nhân dân.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Lấy phiếu tín nhiệm, bỏ phiếu tín nhiệm đối với những người giữ chức vụ do HĐND bầu là quyền lực tối cao của HĐND để kiểm soát nhân sự địa phương."
+  },
+  {
+    "ID": 149,
+    "CauHoi": "Ủy ban nhân dân là cơ quan hành chính nhà nước ở địa phương và do nhân dân trực tiếp bầu ra.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Ủy ban nhân dân là cơ quan hành chính nhà nước ở địa phương, tuy nhiên không do nhân dân trực tiếp bầu ra mà do Hội đồng nhân dân cùng cấp bầu ra."
+  },
+  {
+    "ID": 150,
+    "CauHoi": "Hội đồng nhân dân không có quyền bãi nhiệm các thành viên của Ủy ban nhân dân.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Hội đồng nhân dân không những có quyền hình thành nên Ủy ban nhân dân mà còn có quyền bãi nhiệm, miễn nhiệm các thành viên của Ủy ban nhân dân cùng cấp do mình bầu ra."
+  },
+  {
+    "ID": 151,
+    "CauHoi": "Hiến pháp Pháp năm 1791 là bản Hiến pháp thành văn đầu tiên trên thế giới.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo nội dung tài liệu, Hiến pháp Hoa Kỳ (1787) mới là bản Hiến pháp thành văn đầu tiên trên thế giới. Hiến pháp Pháp (1791) là bản Hiến pháp thành văn đầu tiên của châu Âu."
+  },
+  {
+    "ID": 152,
+    "CauHoi": "Hiến pháp năm 1959 là bản hiến pháp ra đời trong hoàn cảnh đất nước đã hoàn toàn thống nhất, cả nước đi lên chủ nghĩa xã hội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Hiến pháp năm 1959 ra đời trong hoàn cảnh đất nước tạm thời bị chia cắt làm hai miền. Miền Bắc bước vào thời kỳ quá độ lên chủ nghĩa xã hội và làm hậu phương cho cuộc đấu tranh thống nhất nước nhà. Hiến pháp 1980 mới ra đời khi đất nước đã thống nhất."
+  },
+  {
+    "ID": 153,
+    "CauHoi": "Một trong những đặc điểm chung của lịch sử lập hiến Việt Nam là tính kế thừa.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Lịch sử lập hiến Việt Nam có tính kế thừa, các bản Hiến pháp sau luôn kế thừa những giá trị cốt lõi của bản trước, đặc biệt là tư tưởng dân chủ của Hiến pháp 1946."
+  },
+  {
+    "ID": 154,
+    "CauHoi": "Việc trưng cầu ý dân là một bước thủ tục bắt buộc phải có trong mọi quy trình thông qua hoặc sửa đổi Hiến pháp tại Việt Nam hiện nay.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo quy trình làm Hiến pháp quy định tại Hiến pháp 2013, bước trưng cầu ý dân là bước đặc biệt và chỉ thực hiện trong trường hợp Quốc hội thấy cần thiết mới quyết định việc trưng cầu ý dân, không phải là bước bắt buộc trong mọi quy trình."
+  },
+  {
+    "ID": 155,
+    "CauHoi": "Tính giai cấp và tính dân tộc là đặc điểm chung của quyền con người trên toàn thế giới.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tính phổ quát, tính không thể chia cắt và phụ thuộc lẫn nhau mới là các đặc điểm chung của quyền con người. Còn tính giai cấp và tính dân tộc (quyền cá nhân gắn kết với lợi ích cộng đồng, dân tộc) là đặc điểm riêng biệt của Hiến pháp Việt Nam."
+  },
+  {
+    "ID": 156,
+    "CauHoi": "Nghĩa vụ bảo đảm và thực hiện (Fulfill) quyền con người đòi hỏi Nhà nước không chỉ tôn trọng mà còn phải chủ động tạo điều kiện vật chất để người dân hưởng quyền.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Nghĩa vụ bảo đảm và thực hiện là nghĩa vụ chủ động. Nhà nước phải ban hành các chính sách kinh tế - xã hội, đầu tư ngân sách để tạo điều kiện thực tế (như xây trường học, bệnh viện) cho người dân hưởng quyền."
+  },
+  {
+    "ID": 157,
+    "CauHoi": "Nguyên tắc mọi người đều bình đẳng trước pháp luật chỉ giới hạn trong việc bình đẳng về thụ hưởng quyền mà không bao gồm bình đẳng về trách nhiệm pháp lý.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo tài liệu, nguyên tắc bình đẳng trước pháp luật bao gồm cả bình đẳng về thụ hưởng quyền, bình đẳng về thực hiện nghĩa vụ và bình đẳng về trách nhiệm pháp lý."
+  },
+  {
+    "ID": 158,
+    "CauHoi": "Đoàn Thanh niên và Hội Cựu chiến binh là các tổ chức thuộc thành tố Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội trong hệ thống chính trị.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Hệ thống chính trị Việt Nam bao gồm Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội như: Công đoàn, Hội Nông dân, Đoàn Thanh niên, Hội Liên hiệp Phụ nữ, Hội Cựu chiến binh. Các tổ chức này đóng vai trò là cơ sở chính trị của chính quyền nhân dân."
+  },
+  {
+    "ID": 159,
+    "CauHoi": "Bầu cử đại biểu Quốc hội và Hội đồng nhân dân là phương thức để nhân dân thực hiện quyền lực thông qua hình thức dân chủ trực tiếp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Bầu cử là định chế dân chủ, là phương thức pháp lý để nhân dân thực hiện quyền lực nhà nước thông qua hình thức dân chủ đại diện, bằng cách lựa chọn ra người thay mặt mình nắm giữ các chức vụ trong các cơ quan đại biểu (Quốc hội, HĐND)."
+  },
+  {
+    "ID": 160,
+    "CauHoi": "Nguyên tắc bình đẳng trong bầu cử đảm bảo mỗi cử tri chỉ được ghi tên vào một danh sách cử tri, bỏ một phiếu bầu và giá trị các phiếu bầu là ngang nhau.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Nguyên tắc bình đẳng đảm bảo mỗi cử tri chỉ có một lá phiếu và giá trị của mọi lá phiếu là như nhau, không có đặc quyền nhằm ngăn chặn việc thao túng kết quả bầu cử."
+  },
+  {
+    "ID": 161,
+    "CauHoi": "Người đang bị khởi tố bị can vẫn có quyền ứng cử đại biểu Quốc hội nếu chưa có bản án kết tội của Tòa án.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo Điều 37 Luật Bầu cử 2015, người đang bị khởi tố bị can thuộc diện những trường hợp không được quyền ứng cử đại biểu Quốc hội và đại biểu Hội đồng nhân dân."
+  },
+  {
+    "ID": 162,
+    "CauHoi": "Danh sách cử tri tham gia bầu cử phải được niêm yết công khai tại trụ sở UBND cấp xã chậm nhất là 30 ngày trước ngày bầu cử.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo quy định của pháp luật hiện hành, danh sách cử tri phải được niêm yết công khai tại trụ sở UBND cấp xã và những nơi công cộng của khu vực bỏ phiếu chậm nhất là 40 ngày trước ngày bầu cử, không phải 30 ngày."
+  },
+  {
+    "ID": 163,
+    "CauHoi": "Pháp luật cho phép người ứng cử đại biểu Quốc hội dùng tiền hoặc một số lợi ích vật chất nhất định để vận động sự ủng hộ của cử tri.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo Điều 68 quy định về những hành vi bị cấm trong vận động bầu cử, pháp luật tuyệt đối cấm sử dụng tiền, vật chất hoặc hứa hẹn tặng quà để lôi kéo, mua chuộc cử tri (tránh tình trạng mua phiếu)."
+  },
+  {
+    "ID": 164,
+    "CauHoi": "Hội nghị tiếp xúc cử tri để vận động bầu cử do Ủy ban bầu cử các cấp chủ trì tổ chức.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Hình thức vận động bầu cử trực tiếp thông qua hội nghị tiếp xúc cử tri do Ban Thường trực Ủy ban Mặt trận Tổ quốc cấp có thẩm quyền chủ trì và tổ chức, chứ không phải Ủy ban bầu cử."
+  },
+  {
+    "ID": 165,
+    "CauHoi": "Trong bầu cử, để trúng cử, ứng cử viên chỉ cần có số phiếu bầu cao hơn các ứng viên khác mà không cần quan tâm đến tỷ lệ phiếu hợp lệ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Nguyên tắc xác định trúng cử quy định người trúng cử phải có số phiếu bầu quá một nửa (>50%) tổng số phiếu bầu hợp lệ, đồng thời phải có số phiếu cao hơn theo thứ tự từ cao xuống thấp."
+  },
+  {
+    "ID": 166,
+    "CauHoi": "Ban Dân tộc được xếp ngang hàng như một trong 9 Ủy ban chuyên trách của Quốc hội hiện nay.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Trong cơ cấu tổ chức của Quốc hội, cơ quan phụ trách chính sách dân tộc được gọi là \"Hội đồng Dân tộc\" và cơ quan này đứng ngang hàng với 9 Ủy ban chuyên trách khác, không gọi là \"Ban Dân tộc\" ở cấp Quốc hội."
+  },
+  {
+    "ID": 167,
+    "CauHoi": "Kỳ họp thứ nhất của mỗi khóa Quốc hội chủ yếu tập trung vào việc kiện toàn nhân sự, bầu các chức danh lãnh đạo chủ chốt của Nhà nước.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Kỳ họp thứ nhất diễn ra sau cuộc tổng tuyển cử, nội dung chính và quan trọng nhất của kỳ họp này là bầu ra các chức danh lãnh đạo chủ chốt (Chủ tịch nước, Thủ tướng, Chủ tịch Quốc hội...) và thành lập các cơ quan của Quốc hội nhiệm kỳ mới."
+  },
+  {
+    "ID": 168,
+    "CauHoi": "Trong thời gian Quốc hội không họp, cơ quan tiến hành tố tụng có thể tự do bắt giam Đại biểu Quốc hội mà không cần sự đồng ý của cơ quan nào thuộc Quốc hội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Đại biểu Quốc hội có quyền miễn trừ về thân thể. Khi Quốc hội không họp, không được bắt, giam giữ, khởi tố đại biểu Quốc hội nếu không có sự đồng ý của Ủy ban Thường vụ Quốc hội."
+  },
+  {
+    "ID": 169,
+    "CauHoi": "Ủy ban Thường vụ Quốc hội có thẩm quyền giải tán Hội đồng nhân dân cấp tỉnh nếu cơ quan này gây thiệt hại nghiêm trọng đến lợi ích của nhân dân.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Trong mối quan hệ kiểm soát đối với chính quyền địa phương, Ủy ban Thường vụ Quốc hội có quyền giải tán HĐND cấp tỉnh trong trường hợp cơ quan này gây thiệt hại nghiêm trọng đến lợi ích của nhân dân."
+  },
+  {
+    "ID": 170,
+    "CauHoi": "Đại biểu Quốc hội không bị truy cứu trách nhiệm pháp lý về ý kiến phát biểu hoặc biểu quyết tại kỳ họp Quốc hội trong mọi trường hợp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo quyền miễn trừ về phát ngôn, Đại biểu Quốc hội không bị truy cứu trách nhiệm pháp lý về ý kiến phát biểu tại kỳ họp. Tuy nhiên, vẫn có ngoại lệ: nếu phát ngôn đó tiết lộ bí mật nhà nước thì vẫn bị truy cứu trách nhiệm."
+  },
+  {
+    "ID": 171,
+    "CauHoi": "Nhiệm kỳ của Chủ tịch nước là một khoảng thời gian cố định không phụ thuộc vào nhiệm kỳ của Quốc hội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo Điều 86 Hiến pháp 2013, nhiệm kỳ của Chủ tịch nước không độc lập mà đi theo nhiệm kỳ của Quốc hội (thường là 5 năm)."
+  },
+  {
+    "ID": 172,
+    "CauHoi": "Chủ tịch nước có quyền quyết định cho nhập quốc tịch, thôi quốc tịch hoặc tước quốc tịch Việt Nam.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đây là một trong những quyền hạn thuộc nhóm quyền liên quan đến tư pháp và hành chính cá nhân, Chủ tịch nước là người có thẩm quyền quyết định các vấn đề về quốc tịch Việt Nam."
+  },
+  {
+    "ID": 173,
+    "CauHoi": "Nếu Chủ tịch nước không nhất trí với Pháp lệnh do Ủy ban Thường vụ Quốc hội ban hành, Chủ tịch nước có quyền tự mình bãi bỏ Pháp lệnh đó.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Chủ tịch nước không có quyền tự mình bãi bỏ. Chủ tịch nước chỉ có quyền đề nghị UBTVQH xem xét lại pháp lệnh trong thời hạn 10 ngày. Nếu UBTVQH vẫn tán thành mà Chủ tịch nước không nhất trí thì thẩm quyền quyết định cuối cùng thuộc về Quốc hội."
+  },
+  {
+    "ID": 174,
+    "CauHoi": "Hội đồng Quốc phòng và An ninh là một cơ quan hành chính nhà nước chuyên trách do Thủ tướng Chính phủ đứng đầu.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Hội đồng Quốc phòng và An ninh là một thiết chế hiến định đặc biệt (không phải cơ quan hành chính thông thường) và do Chủ tịch nước giữ chức Chủ tịch Hội đồng, Thủ tướng Chính phủ chỉ đóng vai trò là Phó Chủ tịch Hội đồng."
+  },
+  {
+    "ID": 175,
+    "CauHoi": "Danh sách các thành viên tham gia Hội đồng Quốc phòng và An ninh do Chủ tịch nước đề xuất và phải được Quốc hội phê chuẩn.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Danh sách các thành viên của Hội đồng Quốc phòng và An ninh không do Chủ tịch nước tự quyết định tuyệt đối mà do Chủ tịch nước đề xuất và yêu cầu bắt buộc phải được Quốc hội phê chuẩn."
+  },
+  {
+    "ID": 176,
+    "CauHoi": "Theo quy định của pháp luật hiện hành, Đài Truyền hình Việt Nam (VTV) và Đài Tiếng nói Việt Nam (VOV) là các Cơ quan ngang Bộ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo hệ thống văn bản pháp luật hiện hành về tổ chức Chính phủ, Đài Truyền hình Việt Nam, Đài Tiếng nói Việt Nam và Thông tấn xã Việt Nam là các Cơ quan thuộc Chính phủ (đơn vị sự nghiệp), không phải là Cơ quan ngang Bộ."
+  },
+  {
+    "ID": 177,
+    "CauHoi": "Phiên họp của Chính phủ chỉ được tiến hành hợp lệ khi có ít nhất hai phần ba (2/3) tổng số thành viên Chính phủ tham dự.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đây là điều kiện tiên quyết về mặt quy trình để tiến hành phiên họp của Chính phủ, nhằm đảm bảo tính đại diện và tập trung dân chủ của tập thể Chính phủ."
+  },
+  {
+    "ID": 178,
+    "CauHoi": "Phó Thủ tướng Chính phủ hoạt động độc lập và có thẩm quyền ban hành các quyết định điều hành cá nhân ngang bằng với Thủ tướng Chính phủ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Phó Thủ tướng Chính phủ mang tính chất hỗ trợ và phục tùng, không có quyền hạn độc lập mà thực hiện quyền lực dựa trên sự ủy quyền và phân công của Thủ tướng, chịu trách nhiệm trực tiếp trước Thủ tướng."
+  },
+  {
+    "ID": 179,
+    "CauHoi": "Thủ tướng Chính phủ có thẩm quyền phê chuẩn việc bầu, miễn nhiệm, cách chức Chủ tịch, Phó Chủ tịch Ủy ban nhân dân cấp tỉnh.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Thủ tướng là người lãnh đạo hệ thống hành chính nhà nước. Khi HĐND cấp tỉnh bầu, miễn nhiệm lãnh đạo UBND cùng cấp, kết quả đó phải được Thủ tướng Chính phủ phê chuẩn mới có hiệu lực."
+  },
+  {
+    "ID": 180,
+    "CauHoi": "Bộ trưởng có quyền ban hành Thông tư để hướng dẫn thi hành luật và các nghị định của Chính phủ thuộc lĩnh vực mình quản lý.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Ban hành Thông tư là hình thức quản lý chuyên ngành đặc thù của Bộ trưởng, dùng để cụ thể hóa và hướng dẫn thi hành luật, nghị định trong phạm vi quản lý nhà nước của Bộ đó."
+  },
+  {
+    "ID": 181,
+    "CauHoi": "Tòa án nhân dân là cơ quan có thẩm quyền thực hiện quyền công tố trong quá trình giải quyết vụ án hình sự.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Chức năng thực hiện quyền công tố (nhân danh Nhà nước để buộc tội) thuộc thẩm quyền của Viện kiểm sát nhân dân. Tòa án nhân dân chỉ có chức năng xét xử (thực hiện quyền tư pháp)."
+  },
+  {
+    "ID": 182,
+    "CauHoi": "Tòa án nhân dân tối cao là cấp xét xử sơ thẩm đối với những vụ án hình sự đặc biệt nghiêm trọng mang tính chất quốc gia.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tòa án nhân dân tối cao không làm nhiệm vụ xét xử sơ thẩm. Nhiệm vụ chính của cơ quan này là Giám đốc thẩm, tái thẩm các bản án bị kháng nghị và tổng kết kinh nghiệm xét xử, phát triển án lệ."
+  },
+  {
+    "ID": 183,
+    "CauHoi": "Tòa án quân sự là các cơ quan trực thuộc sự quản lý tuyệt đối của Bộ Quốc phòng và nằm ngoài hệ thống Tòa án nhân dân.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tòa án quân sự là một hệ thống đặc thù nhưng vẫn là bộ phận cấu thành nên hệ thống Tòa án nhân dân Việt Nam, thực hiện chức năng xét xử của Nhà nước đối với các vụ án liên quan đến quân đội."
+  },
+  {
+    "ID": 184,
+    "CauHoi": "Người không công tác tại Tòa án nhưng giữ chức vụ cao ở cơ quan Trung ương và am hiểu pháp luật vẫn có thể được tuyển chọn làm Thẩm phán TAND tối cao.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đối với ngạch Thẩm phán TAND tối cao, pháp luật cho phép trường hợp đặc biệt tuyển chọn những người không công tác tại Tòa án nhưng giữ chức vụ cao, có kiến thức sâu rộng về pháp luật để đáp ứng yêu cầu năng lực đặc thù."
+  },
+  {
+    "ID": 185,
+    "CauHoi": "Hội thẩm quân nhân tham gia xét xử tại các Tòa án quân sự do Bộ trưởng Bộ Quốc phòng trực tiếp bổ nhiệm.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo quy trình hình thành Hội thẩm, Hội thẩm quân nhân không do Bộ trưởng bổ nhiệm mà do các quân nhân tại ngũ bầu ra nhằm đảm bảo tính dân chủ và khách quan tương tự như Hội thẩm nhân dân do HĐND bầu."
+  },
+  {
+    "ID": 186,
+    "CauHoi": "Kiểm sát viên Viện kiểm sát nhân dân tối cao có nhiệm kỳ cố định là 10 năm giống như các ngạch Kiểm sát viên khác.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khác với các ngạch dưới (có nhiệm kỳ 5 năm hoặc 10 năm), Kiểm sát viên VKSND tối cao có nhiệm kỳ tính từ khi được bổ nhiệm cho đến khi nghỉ hưu hoặc chuyển công tác khác."
+  },
+  {
+    "ID": 187,
+    "CauHoi": "Ủy ban kiểm sát là thiết chế bắt buộc phải có ở tất cả các cấp Viện kiểm sát, bao gồm cả Viện kiểm sát nhân dân khu vực (cấp cơ sở).",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo quy định về tổ chức Viện kiểm sát, Ủy ban kiểm sát chỉ được thành lập tại mỗi Viện kiểm sát từ cấp tỉnh trở lên (cấp tỉnh, cấp cao, tối cao) để thực hiện chế độ lãnh đạo tập thể, không thành lập ở cấp khu vực/huyện."
+  },
+  {
+    "ID": 188,
+    "CauHoi": "Cơ quan điều tra của Viện kiểm sát nhân dân tối cao có nhiệm vụ chuyên điều tra các tội phạm xâm phạm hoạt động tư pháp.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Cơ quan điều tra của VKSND tối cao là cơ quan chuyên biệt chỉ điều tra các tội phạm xâm phạm hoạt động tư pháp và tội phạm tham nhũng, chức vụ xảy ra trong hoạt động tư pháp để đảm bảo kiểm soát quyền lực."
+  },
+  {
+    "ID": 189,
+    "CauHoi": "Chính phủ có thể dùng Nghị định để thực hiện việc phân quyền cho chính quyền địa phương.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo nguyên tắc phân định thẩm quyền, Quốc hội là chủ thể duy nhất có quyền phân quyền cho chính quyền địa phương và hình thức bắt buộc là phải thông qua việc ban hành luật hoặc nghị quyết của Quốc hội."
+  },
+  {
+    "ID": 190,
+    "CauHoi": "Hội đồng nhân dân thành phố trực thuộc Trung ương có thể thành lập Ban Đô thị và Ban Dân tộc.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Luật quy định HĐND thành phố có Ban Đô thị. Ngoài ra, theo Luật hiện hành, HĐND thành phố trực thuộc trung ương cũng có thể thành lập Ban Dân tộc (điểm bổ sung nhằm đáp ứng thực tế sáp nhập và đặc điểm dân cư)."
+  },
+  {
+    "ID": 191,
+    "CauHoi": "Hội đồng nhân dân cấp xã được tổ chức gồm 3 ban chuyên môn là Ban Pháp chế, Ban Kinh tế - Xã hội và Ban Đô thị.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Hội đồng nhân dân cấp xã chỉ bao gồm 2 ban cơ bản để tinh gọn biên chế là: Ban Pháp chế và Ban Kinh tế - Xã hội. Ban Đô thị chỉ tồn tại ở HĐND cấp thành phố trực thuộc trung ương."
+  },
+  {
+    "ID": 192,
+    "CauHoi": "Chủ tịch Ủy ban nhân dân cấp xã do cử tri trên địa bàn xã đó bầu trực tiếp theo nguyên tắc phổ thông đầu phiếu.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tại Việt Nam, Chủ tịch UBND ở mọi cấp đều không do cử tri trực tiếp bầu ra. Chủ tịch UBND cấp xã do Hội đồng nhân dân cấp xã bầu ra trong số các đại biểu HĐND (hoặc giới thiệu theo luật định)."
+  },
+  {
+    "ID": 193,
+    "CauHoi": "Ở các đô thị áp dụng mô hình chính quyền đô thị không tổ chức Hội đồng nhân dân cấp phường, Ủy ban nhân dân phường sẽ hoạt động theo chế độ thủ trưởng.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tại các nơi không tổ chức HĐND cấp phường/quận, UBND cấp đó mất đi vai trò là \"cơ quan chấp hành của HĐND cùng cấp\" và chuyển sang hoạt động theo chế độ thủ trưởng dưới dạng một cơ quan hành chính nhà nước phụ thuộc cấp trên."
+  },
+  {
+    "ID": 194,
+    "CauHoi": "Hội đồng nhân dân và Ủy ban nhân dân cùng cấp có mối quan hệ trực thuộc dọc, trong đó Ủy ban nhân dân có quyền ra quyết định giải tán Hội đồng nhân dân.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "HĐND là cơ quan quyền lực bầu ra UBND, UBND là cơ quan chấp hành của HĐND và chịu sự giám sát của HĐND. UBND không có thẩm quyền giải tán HĐND cùng cấp. Thẩm quyền giải tán HĐND cấp tỉnh thuộc về Ủy ban Thường vụ Quốc hội."
+  },
+  {
+    "ID": 195,
+    "CauHoi": "Từ năm 2026, Hội đồng nhân dân cấp tỉnh có thêm thẩm quyền quyết định các chủ trương về xây dựng hạ tầng dữ liệu và hạ tầng số tại địa phương.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Định hướng cập nhật quy định đến năm 2026 bổ sung cho HĐND cấp tỉnh các quyền hạn liên quan đến việc xây dựng chính quyền số, bao gồm hạ tầng dữ liệu và hạ tầng số địa phương."
+  },
+  {
+    "ID": 196,
+    "CauHoi": "Khi biểu quyết một vấn đề quan trọng, nếu số phiếu của các thành viên Ủy ban nhân dân ngang nhau, quyết định cuối cùng sẽ được thực hiện theo ý kiến của Chủ tịch Hội đồng nhân dân cùng cấp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Trong phiên họp của Ủy ban nhân dân, khi biểu quyết các quyết định tập thể, nếu số phiếu ngang nhau thì quyết định sẽ được thực hiện theo ý kiến mà Chủ tịch Ủy ban nhân dân (hoặc Thủ tướng đối với Chính phủ) đã biểu quyết, không phải Chủ tịch HĐND."
+  },
+  {
+    "ID": 197,
+    "CauHoi": "Thường trực Hội đồng nhân dân cấp xã không bao gồm các Ủy viên Thường trực là Trưởng các Ban của Hội đồng nhân dân như ở cấp tỉnh hay cấp huyện.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Để tinh gọn biên chế, Thường trực HĐND cấp xã chỉ bao gồm Chủ tịch và Phó Chủ tịch HĐND, không cấu tạo thêm các Ủy viên là Trưởng các Ban chuyên môn như ở cấp cao hơn."
+  },
+  {
+    "ID": 198,
+    "CauHoi": "Việc phân cấp trong hoạt động của chính quyền địa phương là việc giao thẩm quyền một cách tạm thời, có thời hạn nhất định.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Phân cấp là việc giao thẩm quyền để thực hiện một cách thường xuyên, liên tục, ổn định. Việc giao thẩm quyền mang tính tạm thời, có thời hạn nhất định là đặc điểm của hoạt động Ủy quyền, không phải Phân cấp."
+  },
+  {
+    "ID": 199,
+    "CauHoi": "Kiểm sát viên của Viện kiểm sát nhân dân có quyền bảo lưu ý kiến bằng văn bản nếu cho rằng chỉ đạo của Viện trưởng là trái pháp luật.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo nguyên tắc hoạt động, mặc dù Kiểm sát viên phải phục tùng Viện trưởng, nhưng nếu thấy chỉ đạo trái luật, họ có quyền báo cáo bằng văn bản và bảo lưu ý kiến. Viện trưởng phải tự chịu trách nhiệm về quyết định của mình."
+  },
+  {
+    "ID": 200,
+    "CauHoi": "Đại biểu Hội đồng nhân dân có quyền bãi bỏ các văn bản trái pháp luật của Ủy ban nhân dân cùng cấp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Thẩm quyền bãi bỏ các văn bản sai trái của UBND cùng cấp thuộc về tập thể Hội đồng nhân dân (thông qua Nghị quyết tại kỳ họp), chứ không phải là thẩm quyền cá nhân của một Đại biểu Hội đồng nhân dân."
+  },
+  {
+    "ID": 201,
+    "CauHoi": "Đối tượng điều chỉnh của ngành Luật Hiến pháp bao trùm tất cả các quan hệ xã hội trong đời sống.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo tài liệu, Luật Hiến pháp không điều chỉnh tất cả các quan hệ xã hội mà chỉ chọn lọc những quan hệ đóng vai trò nền tảng, cơ bản nhất gắn liền với việc xác lập chế độ chính trị, kinh tế, quyền con người và tổ chức bộ máy nhà nước."
+  },
+  {
+    "ID": 202,
+    "CauHoi": "Quy phạm pháp luật Hiến pháp luôn có cấu trúc đầy đủ 3 thành phần: Giả định, Quy định, Chế tài.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khác với các ngành luật khác thường có đủ 3 thành phần, quy phạm pháp luật Hiến pháp thường thiếu phần Chế tài do Hiến pháp quy định những vấn đề chung nhất, chế tài vi phạm thường được chuyển hóa sang luật chuyên ngành."
+  },
+  {
+    "ID": 203,
+    "CauHoi": "Các văn bản dưới luật như lệnh của Chủ tịch nước, nghị định của Chính phủ hoàn toàn không được coi là nguồn của Luật Hiến pháp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tài liệu chỉ rõ nguồn của Luật Hiến pháp vẫn bao gồm các văn bản dưới luật (như nghị quyết của Ủy ban Thường vụ Quốc hội, lệnh của Chủ tịch nước, nghị định của Chính phủ) nếu chúng có nội dung liên quan đến việc tổ chức và thực thi quyền lực nhà nước hoặc quyền cơ bản của công dân."
+  },
+  {
+    "ID": 204,
+    "CauHoi": "Sự ra đời của Hiến pháp gắn liền với sự xuất hiện của phương thức sản xuất tư bản chủ nghĩa.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tiền đề kinh tế - xã hội cho sự ra đời của Hiến pháp bắt nguồn từ sự xuất hiện của phương thức sản xuất tư bản chủ nghĩa, đòi hỏi quyền tự do kinh doanh và quyền sở hữu tài sản phải được bảo vệ bằng pháp luật."
+  },
+  {
+    "ID": 205,
+    "CauHoi": "Để bảo vệ Hiến pháp, Việt Nam đã thành lập một cơ quan phán quyết chuyên trách là Tòa án Hiến pháp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Cơ chế bảo vệ Hiến pháp tại Việt Nam là mô hình phi tập trung, mang tính chất giám sát chính trị - pháp lý phối hợp giữa nhiều cơ quan (Quốc hội, UBTVQH, Chủ tịch nước...) và chưa có cơ quan phán quyết chuyên trách như Tòa án Hiến pháp."
+  },
+  {
+    "ID": 206,
+    "CauHoi": "Hiến pháp 1946 là bản hiến pháp mang đậm dấu ấn cơ chế tập trung quan liêu bao cấp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Hiến pháp năm 1980 mới là bản Hiến pháp mang đậm dấu ấn cơ chế tập trung quan liêu bao cấp. Hiến pháp 1946 là bản Hiến pháp dân chủ, tư dân, mang đậm tính dân tộc và đoàn kết."
+  },
+  {
+    "ID": 207,
+    "CauHoi": "Quyền con người mang tính phổ quát và được áp dụng cho mọi cá nhân đang có mặt trên lãnh thổ Việt Nam.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo đặc điểm của quyền con người (tính phổ quát), quyền con người thuộc về mọi thành viên của nhân loại, không phân biệt quốc tịch, do đó áp dụng cho mọi cá nhân có mặt trên lãnh thổ Việt Nam."
+  },
+  {
+    "ID": 208,
+    "CauHoi": "Việc hạn chế quyền con người, quyền công dân có thể được quy định chi tiết trong các Thông tư hoặc Nghị định.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo khoản 2 Điều 14 Hiến pháp 2013, nguyên tắc hạn chế quyền con người, quyền công dân yêu cầu sự hạn chế này chỉ có thể được quy định bằng văn bản là 'Luật' do Quốc hội ban hành, không được phép quy định ở các văn bản dưới luật."
+  },
+  {
+    "ID": 209,
+    "CauHoi": "Quyền cơ bản của công dân được xác lập dựa trên mối quan hệ liên kết pháp lý là quốc tịch đối với Nhà nước Việt Nam.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Quyền công dân có tính gắn liền với quốc tịch, là chủ thể đặc thù. Một cá nhân chỉ có quyền công dân khi có mối quan hệ liên kết pháp lý (quốc tịch) với Nhà nước Cộng hòa XHCN Việt Nam."
+  },
+  {
+    "ID": 210,
+    "CauHoi": "Nguyên tắc quyền không tách rời nghĩa vụ yêu cầu cá nhân thực hiện quyền của mình không được xâm phạm đến lợi ích quốc gia, dân tộc.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Điều 15 Hiến pháp 2013, mỗi cá nhân được hưởng quyền nhưng đồng thời phải có trách nhiệm. Việc thực hiện quyền không được xâm phạm đến lợi ích quốc gia, dân tộc, quyền và lợi ích hợp pháp của người khác."
+  },
+  {
+    "ID": 211,
+    "CauHoi": "Mặt trận Tổ quốc Việt Nam là cơ quan có thẩm quyền ban hành pháp luật để quản lý xã hội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Mặt trận Tổ quốc Việt Nam không thực hiện quyền lực nhà nước (cưỡng chế) để ban hành pháp luật quản lý xã hội, mà hoạt động bằng phương pháp giáo dục, thuyết phục, vận động và thực hiện giám sát, phản biện xã hội."
+  },
+  {
+    "ID": 212,
+    "CauHoi": "Đảng Cộng sản Việt Nam là một cơ quan hành pháp trong bộ máy nhà nước Cộng hòa XHCN Việt Nam.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Đảng Cộng sản Việt Nam là lực lượng lãnh đạo Nhà nước và xã hội, không phải là một cơ quan nằm trong bộ máy nhà nước."
+  },
+  {
+    "ID": 213,
+    "CauHoi": "Nguyên tắc tập trung dân chủ đòi hỏi các quyết định của cơ quan dân cử phải được thảo luận tập thể và quyết định theo đa số.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đây là biểu hiện tính dân chủ trong nguyên tắc tập trung dân chủ (Điều 8 Hiến pháp 2013), đảm bảo các quyết định của cơ quan dân cử được quyết định theo đa số dựa trên thảo luận tập thể."
+  },
+  {
+    "ID": 214,
+    "CauHoi": "Độ tuổi để có quyền ứng cử đại biểu Quốc hội theo quy định của Hiến pháp 2013 là đủ 18 tuổi trở lên.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo Điều 27 Hiến pháp 2013, công dân đủ 18 tuổi trở lên có quyền bầu cử, còn quyền ứng cử đòi hỏi công dân phải đủ 21 tuổi trở lên."
+  },
+  {
+    "ID": 215,
+    "CauHoi": "Người mất năng lực hành vi dân sự không được ghi tên vào danh sách cử tri trong quá trình bầu cử.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Điều 30 Luật Bầu cử 2015, người mất năng lực hành vi dân sự thuộc nhóm những trường hợp không được ghi tên vào danh sách cử tri tham gia bầu cử."
+  },
+  {
+    "ID": 216,
+    "CauHoi": "Người ứng cử đại biểu Quốc hội không được phép trình bày chương trình hành động của mình trên báo chí hay đài phát thanh.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo Điều 62, vận động bầu cử có hình thức gián tiếp thông qua phương tiện thông tin đại chúng. Người ứng cử được phép trình bày chương trình hành động trên báo chí, đài phát thanh, truyền hình tại địa phương."
+  },
+  {
+    "ID": 217,
+    "CauHoi": "Việc bỏ phiếu trong bầu cử đại biểu Quốc hội và HĐND bắt đầu từ 7 giờ sáng đến 7 giờ tối cùng ngày.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Thời gian bỏ phiếu được quy định rõ trong phần thủ tục bầu cử, bắt đầu từ 7 giờ sáng đến 7 giờ tối trong ngày bỏ phiếu (thường là ngày Chủ nhật)."
+  },
+  {
+    "ID": 218,
+    "CauHoi": "Mặt trận Tổ quốc Việt Nam là cơ quan chủ trì 3 bước hiệp thương để lập danh sách những người ứng cử.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Quy trình hiệp thương là khâu quan trọng nhất trong bầu cử nhằm sàng lọc ứng viên và Mặt trận Tổ quốc Việt Nam là cơ quan đứng ra chủ trì tổ chức 3 bước hiệp thương này."
+  },
+  {
+    "ID": 219,
+    "CauHoi": "Ủy ban Thường vụ Quốc hội là cơ quan có thẩm quyền cao nhất trong việc ban hành Hiến pháp và các đạo luật.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Ủy ban Thường vụ Quốc hội chỉ có thẩm quyền ban hành Pháp lệnh. Thẩm quyền ban hành Hiến pháp và các đạo luật (chức năng lập hiến và lập pháp) là độc quyền của toàn thể Quốc hội."
+  },
+  {
+    "ID": 220,
+    "CauHoi": "Tổng Thư ký Quốc hội có trách nhiệm tham mưu về dự kiến chương trình làm việc, trình tự thủ tục của Quốc hội.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Trong cơ cấu bộ máy giúp việc, Tổng Thư ký Quốc hội là người tham mưu về dự kiến chương trình làm việc, trình tự thủ tục và quản lý các hoạt động nghiệp vụ của Quốc hội."
+  },
+  {
+    "ID": 221,
+    "CauHoi": "Mọi nghị quyết và đạo luật của Quốc hội đều bắt buộc phải được ít nhất 2/3 tổng số đại biểu biểu quyết tán thành để có giá trị pháp lý.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Nguyên tắc chung của Quốc hội là quyết định theo đa số, tức là chỉ cần quá nửa (>50%) tổng số đại biểu biểu quyết tán thành. Tỷ lệ 2/3 chỉ áp dụng cho trường hợp đặc biệt như sửa đổi Hiến pháp hoặc bãi nhiệm đại biểu."
+  },
+  {
+    "ID": 222,
+    "CauHoi": "Kỳ họp bất thường của Quốc hội có thể được triệu tập khi có yêu cầu của ít nhất 1/3 tổng số đại biểu Quốc hội.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo quy định, kỳ họp bất thường được triệu tập khi có yêu cầu của Chủ tịch nước, Thủ tướng Chính phủ, hoặc ít nhất một phần ba (1/3) tổng số đại biểu Quốc hội yêu cầu, hoặc do UBTVQH quyết định."
+  },
+  {
+    "ID": 223,
+    "CauHoi": "Đại biểu Quốc hội không bị truy cứu trách nhiệm pháp lý về ý kiến phát biểu tại kỳ họp Quốc hội, ngoại trừ trường hợp tiết lộ bí mật nhà nước.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đây là quyền miễn trừ về phát ngôn của đại biểu. Đại biểu được tự do phát biểu và không bị truy cứu, nhưng tiết lộ bí mật nhà nước là một ngoại lệ và hành vi đó sẽ bị xử lý."
+  },
+  {
+    "ID": 224,
+    "CauHoi": "Chủ tịch nước Cộng hòa XHCN Việt Nam do cử tri toàn quốc trực tiếp bầu ra thông qua phổ thông đầu phiếu.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Chủ tịch nước tại Việt Nam do Quốc hội bầu ra trong số các đại biểu Quốc hội, không phải do cử tri toàn quốc trực tiếp bầu."
+  },
+  {
+    "ID": 225,
+    "CauHoi": "Chủ tịch nước có quyền đề nghị Ủy ban Thường vụ Quốc hội xem xét lại pháp lệnh trong thời hạn 10 ngày trước khi công bố.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Trong nhóm quyền hạn liên quan đến lập pháp, Chủ tịch nước có quyền đề nghị Ủy ban Thường vụ Quốc hội xem xét lại pháp lệnh trong thời hạn 10 ngày."
+  },
+  {
+    "ID": 226,
+    "CauHoi": "Thẩm quyền quyết định đặc xá cho phạm nhân thuộc về Thủ tướng Chính phủ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Quyền đặc xá là một thẩm quyền riêng biệt, quan trọng thuộc về Chủ tịch nước với tư cách là người đứng đầu Nhà nước, thể hiện chính sách nhân đạo quốc gia."
+  },
+  {
+    "ID": 227,
+    "CauHoi": "Hiến pháp năm 1980 đã thiết lập chức danh Chủ tịch nước là một cá nhân để thay mặt Nhà nước về đối nội và đối ngoại.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Hiến pháp năm 1980 xóa bỏ chế độ Chủ tịch nước cá nhân và thiết lập Hội đồng Nhà nước, đóng vai trò như một cơ quan hoạt động thường xuyên của Quốc hội và là 'Chủ tịch tập thể'."
+  },
+  {
+    "ID": 228,
+    "CauHoi": "Hội đồng Quốc phòng và An ninh là một cơ quan hành chính thông thường nằm trong cơ cấu tổ chức của Chính phủ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Hội đồng Quốc phòng và An ninh không phải là cơ quan hành chính hay lập pháp thông thường, mà là một thiết chế hiến định đặc biệt hoạt động theo chế độ tập thể do Chủ tịch nước làm Chủ tịch."
+  },
+  {
+    "ID": 229,
+    "CauHoi": "Thủ tướng Chính phủ nắm giữ chức vụ Chủ tịch Hội đồng Quốc phòng và An ninh.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Chủ tịch nước giữ chức Chủ tịch Hội đồng Quốc phòng và An ninh. Thủ tướng Chính phủ chỉ giữ vai trò là Phó Chủ tịch Hội đồng này."
+  },
+  {
+    "ID": 230,
+    "CauHoi": "Chính phủ vừa là cơ quan hành chính nhà nước cao nhất, vừa là cơ quan thực hiện quyền hành pháp và cơ quan chấp hành của Quốc hội.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Hiến pháp 2013 xác định Chính phủ có 3 vị trí pháp lý quan trọng: cơ quan hành chính nhà nước cao nhất, cơ quan thực hiện quyền hành pháp, và là cơ quan chấp hành của Quốc hội."
+  },
+  {
+    "ID": 231,
+    "CauHoi": "Tất cả các thành viên trong cơ cấu tổ chức của Chính phủ đều bắt buộc phải là Đại biểu Quốc hội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo Hiến pháp 2013, chỉ có Thủ tướng Chính phủ mới bắt buộc phải là Đại biểu Quốc hội. Các chức danh khác như Phó Thủ tướng, Bộ trưởng không bắt buộc."
+  },
+  {
+    "ID": 232,
+    "CauHoi": "Thủ tướng Chính phủ có thẩm quyền đình chỉ việc thi hành hoặc bãi bỏ văn bản của Ủy ban nhân dân cấp tỉnh nếu văn bản đó trái Hiến pháp và pháp luật.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Trong hoạt động điều hành cá nhân, Thủ tướng có thẩm quyền kiểm tra và đình chỉ, bãi bỏ các văn bản sai trái của Bộ trưởng hoặc UBND cấp tỉnh."
+  },
+  {
+    "ID": 233,
+    "CauHoi": "Nếu một Bộ trưởng đã phản đối quyết định tại phiên họp Chính phủ, Bộ trưởng đó sẽ không phải chịu trách nhiệm liên đới khi quyết định đó được đa số thông qua.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo nguyên tắc tập thể của Chính phủ, một khi quyết định đã được đa số thông qua, nó trở thành quyết định của tập thể và mọi thành viên đều phải chịu trách nhiệm liên đới, dù ý kiến phản đối có được ghi nhận."
+  },
+  {
+    "ID": 234,
+    "CauHoi": "Tòa án nhân dân là cơ quan duy nhất có thẩm quyền thực hiện chức năng xét xử tại nước Cộng hòa xã hội chủ nghĩa Việt Nam.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tòa án nhân dân là cơ quan xét xử của nước Cộng hòa XHCN Việt Nam, thực hiện quyền tư pháp. Chức năng xét xử là duy nhất và độc quyền của Tòa án."
+  },
+  {
+    "ID": 235,
+    "CauHoi": "Tòa án nhân dân tối cao là cơ quan trực tiếp xét xử sơ thẩm đối với tất cả các vụ án hình sự đặc biệt nghiêm trọng.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tòa án nhân dân tối cao không làm nhiệm vụ xét xử sơ thẩm. Nhiệm vụ của nó là Giám đốc thẩm, tái thẩm các bản án bị kháng nghị và tổng kết án lệ."
+  },
+  {
+    "ID": 236,
+    "CauHoi": "Nguyên tắc Thẩm phán và Hội thẩm xét xử độc lập yêu cầu họ không được tuân theo bất kỳ văn bản pháp luật nào ngoài Hiến pháp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Nguyên tắc này là Thẩm phán và Hội thẩm xét xử độc lập và 'chỉ tuân theo pháp luật', tức là bao gồm Hiến pháp và toàn bộ hệ thống các văn bản pháp luật hiện hành chứ không phải chỉ mình Hiến pháp."
+  },
+  {
+    "ID": 237,
+    "CauHoi": "Theo nguyên tắc thực hiện chế độ hai cấp xét xử, bản án phúc thẩm của Tòa án có hiệu lực pháp luật ngay lập tức.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Chế độ hai cấp xét xử quy định bản án sơ thẩm có thể bị kháng cáo, nhưng bản án phúc thẩm thì có hiệu lực pháp luật ngay lập tức."
+  },
+  {
+    "ID": 238,
+    "CauHoi": "Việc bổ nhiệm Thẩm phán Tòa án nhân dân tối cao do Chánh án Tòa án nhân dân tối cao ra quyết định bổ nhiệm.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Việc bổ nhiệm Thẩm phán TAND tối cao thuộc thẩm quyền của Chủ tịch nước, tuy nhiên phải được Quốc hội phê chuẩn trước khi Chủ tịch nước ra quyết định bổ nhiệm."
+  },
+  {
+    "ID": 239,
+    "CauHoi": "Để đủ điều kiện trở thành Hội thẩm nhân dân, cá nhân bắt buộc phải có bằng cử nhân Luật.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khác với Thẩm phán, Hội thẩm nhân dân có tiêu chuẩn là cần có kiến thức pháp lý và am hiểu pháp luật, nhưng không bắt buộc phải có bằng cử nhân luật."
+  },
+  {
+    "ID": 240,
+    "CauHoi": "Viện kiểm sát nhân dân có hai chức năng chính là thực hành quyền công tố và kiểm sát hoạt động tư pháp.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Điều 107 Hiến pháp 2013, chức năng của Viện kiểm sát nhân dân được quy định rõ là thực hành quyền công tố và kiểm sát hoạt động tư pháp."
+  },
+  {
+    "ID": 241,
+    "CauHoi": "Hiện nay, Viện kiểm sát nhân dân vẫn tiếp tục thực hiện chức năng 'kiểm sát chung' đối với các văn bản của Chính phủ và các Bộ ngành.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Từ Hiến pháp 2013, chức năng của VKSND đã thu hẹp lại, chỉ tập trung vào lĩnh vực tư pháp. Chức năng 'kiểm sát chung' đã được chuyển giao cho hệ thống Thanh tra."
+  },
+  {
+    "ID": 242,
+    "CauHoi": "Chủ tịch nước có thẩm quyền bổ nhiệm, miễn nhiệm, cách chức Kiểm sát viên Viện kiểm sát nhân dân tối cao.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Trong hệ thống VKSND, chỉ riêng đối với ngạch Kiểm sát viên tối cao thì Chủ tịch nước mới là người ra quyết định bổ nhiệm, miễn nhiệm."
+  },
+  {
+    "ID": 243,
+    "CauHoi": "Trong ngành Kiểm sát, Kiểm sát viên có quyền tự do từ chối thi hành mọi chỉ đạo của Viện trưởng nếu cho rằng chỉ đạo đó sai pháp luật.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo nguyên tắc tập trung thống nhất, Kiểm sát viên có quyền báo cáo bằng văn bản và bảo lưu ý kiến nếu thấy chỉ đạo trái luật. Tuy nhiên, nếu Viện trưởng vẫn giữ nguyên quyết định, Kiểm sát viên vẫn phải thi hành."
+  },
+  {
+    "ID": 244,
+    "CauHoi": "Từ ngày 01/07/2025, Tòa án nhân dân cấp huyện được sắp xếp lại và chính thức đổi tên thành Tòa án nhân dân khu vực.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Luật Tổ chức Tòa án nhân dân sửa đổi, từ thời điểm 01/7/2025, Tòa án cấp huyện được đổi tên thành Tòa án nhân dân khu vực và không tổ chức cứng nhắc theo đơn vị hành chính cấp huyện."
+  },
+  {
+    "ID": 245,
+    "CauHoi": "Việc phân quyền cho chính quyền địa phương có thể do Chính phủ tự quyết định thông qua việc ban hành các Nghị định.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Nguyên tắc phân định thẩm quyền quy định rõ Quốc hội là chủ thể duy nhất có quyền phân quyền cho chính quyền địa phương. Hình thức phân quyền là Quốc hội ban hành luật hoặc nghị quyết."
+  },
+  {
+    "ID": 246,
+    "CauHoi": "Uỷ quyền trong hoạt động của chính quyền địa phương bắt buộc phải được thể hiện thông qua một văn bản quy phạm pháp luật.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Việc ủy quyền bắt buộc phải thể hiện bằng văn bản (có giới hạn nội dung, thời gian rõ ràng) nhưng tài liệu khẳng định không bắt buộc đó phải là một văn bản quy phạm pháp luật."
+  },
+  {
+    "ID": 247,
+    "CauHoi": "Hội đồng nhân dân cấp xã hiện nay có cơ cấu tổ chức bao gồm 3 Ban: Ban Pháp chế, Ban Kinh tế - Ngân sách và Ban Văn hóa - Xã hội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Để tinh gọn bộ máy cấp cơ sở, Hội đồng nhân dân cấp xã chỉ có 2 ban cơ bản là Ban Pháp chế và Ban Kinh tế - Xã hội."
+  },
+  {
+    "ID": 248,
+    "CauHoi": "Tại các đô thị áp dụng mô hình chính quyền đô thị không tổ chức HĐND cấp phường, UBND cấp phường sẽ hoạt động theo chế độ thủ trưởng.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Ở những nơi không tổ chức HĐND cấp phường, UBND cấp phường không còn là cơ quan chấp hành của HĐND cùng cấp mà chuyển sang hoạt động độc lập theo chế độ thủ trưởng như một cơ quan hành chính nhà nước cấp dưới."
+  },
+  {
+    "ID": 249,
+    "CauHoi": "Khi biểu quyết một quyết định tập thể trong phiên họp của UBND, nếu số phiếu ngang nhau thì quyết định cuối cùng được thực hiện theo ý kiến của Chủ tịch HĐND cùng cấp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Trong phiên họp UBND, nếu kết quả biểu quyết ngang nhau, quyết định sẽ được thực hiện theo ý kiến mà Chủ tịch UBND (người đứng đầu cơ quan hành chính) đã biểu quyết, không phải Chủ tịch HĐND."
+  },
+  {
+    "ID": 250,
+    "CauHoi": "Hội đồng nhân dân có quyền bãi bỏ các văn bản sai trái của UBND cùng cấp hoặc của HĐND cấp dưới trực tiếp.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đây là một trong những thẩm quyền quan trọng của HĐND trong việc thực hiện chức năng giám sát văn bản, nhằm đảm bảo các cơ quan chấp hành và cơ quan cấp dưới hoạt động đúng Hiến pháp và pháp luật."
+  },
+  {
+    "ID": 251,
+    "CauHoi": "Luật Hiến pháp cung cấp nền tảng pháp lý và tư tưởng để xây dựng các ngành luật khác như Luật Dân sự, Luật Hình sự, Luật Hành chính.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo tài liệu, Luật Hiến pháp đứng ở vị trí trung tâm, là ngành luật cơ bản nhất tạo nguyên tắc chung và là căn cứ liên kết thiết lập nền tảng tư tưởng, pháp lý cho tất cả các ngành luật khác."
+  },
+  {
+    "ID": 252,
+    "CauHoi": "Quy phạm pháp luật Hiến pháp được phân loại thành ba nhóm chính: quy phạm định nghĩa, quy phạm nguyên tắc và quy phạm quyền và nghĩa vụ.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tài liệu chỉ rõ QPPL Hiến pháp chia thành 3 loại chính: Quy phạm định nghĩa (xác định khái niệm), Quy phạm nguyên tắc (xác lập nguyên tắc bộ máy), và Quy phạm quyền và nghĩa vụ (vị thế pháp lý của cá nhân)."
+  },
+  {
+    "ID": 253,
+    "CauHoi": "Luật Ban hành văn bản quy phạm pháp luật 2015 không được sử dụng làm cơ sở pháp lý để xác định nguồn của ngành Luật Hiến pháp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tài liệu nêu rõ hệ thống nguồn của Luật Hiến pháp được xác lập dựa trên Luật Ban hành văn bản quy phạm pháp luật 2015 (sửa đổi, bổ sung 2020) và tính chất đặc thù của Hiến pháp."
+  },
+  {
+    "ID": 254,
+    "CauHoi": "Sau khi Hiến pháp được Quốc hội thông qua, Chủ tịch nước có thời hạn tối đa 30 ngày để ký lệnh công bố Hiến pháp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo quy trình làm Hiến pháp (Bước 5), Chủ tịch nước ký lệnh công bố Hiến pháp chậm nhất là 15 ngày kể từ ngày Hiến pháp được thông qua hoặc kết quả trưng cầu ý dân được công bố, không phải 30 ngày."
+  },
+  {
+    "ID": 255,
+    "CauHoi": "Hiến pháp năm 1992 ra đời trong hoàn cảnh đất nước bắt đầu thực hiện công cuộc Đổi mới và chuyển đổi sang nền kinh tế nhiều thành phần.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tài liệu ghi nhận Hiến pháp năm 1992 là Hiến pháp của thời kỳ đầu đổi mới, ra đời khi cơ chế bao cấp sụp đổ, có nhiệm vụ thể chế hóa đường lối đổi mới và chuyển đổi sang nền kinh tế nhiều thành phần."
+  },
+  {
+    "ID": 256,
+    "CauHoi": "Tính không thể chia cắt và phụ thuộc lẫn nhau là đặc điểm riêng biệt chỉ có trong Luật Hiến pháp Việt Nam về quyền con người.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tính phổ quát và tính không thể chia cắt là các đặc điểm chung của quyền con người trên thế giới. Đặc điểm riêng của Hiến pháp Việt Nam về quyền con người là 'Tính giai cấp và tính dân tộc'."
+  },
+  {
+    "ID": 257,
+    "CauHoi": "Nghĩa vụ bảo vệ (Protect) của Nhà nước đối với quyền con người đòi hỏi Nhà nước phải xuất ngân sách để xây dựng trường học, bệnh viện.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Việc đầu tư ngân sách để xây trường học, bệnh viện thuộc về 'Nghĩa vụ bảo đảm và thực hiện' (Fulfill). Nghĩa vụ bảo vệ (Protect) là việc Nhà nước ngăn chặn xâm phạm quyền con người từ phía các chủ thể khác (như cá nhân, doanh nghiệp)."
+  },
+  {
+    "ID": 258,
+    "CauHoi": "Công đoàn, Hội Nông dân và Hội Liên hiệp Phụ nữ đều là các tổ chức chính trị - xã hội thuộc hệ thống chính trị Việt Nam.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tài liệu liệt kê Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội gồm: Công đoàn, Hội Nông dân, Đoàn Thanh niên, Hội Liên hiệp Phụ nữ, Hội Cựu chiến binh là thành tố cấu thành hệ thống chính trị."
+  },
+  {
+    "ID": 259,
+    "CauHoi": "Trong hệ thống chính trị Việt Nam, Đảng Cộng sản Việt Nam là chủ thể trực tiếp quản lý mọi mặt đời sống xã hội bằng pháp luật.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo cơ chế vận hành hệ thống chính trị, 'Nhà nước' mới là chủ thể quản lý xã hội bằng pháp luật. Đảng Cộng sản Việt Nam đóng vai trò 'lãnh đạo' bằng phương pháp giáo dục, thuyết phục và nêu gương."
+  },
+  {
+    "ID": 260,
+    "CauHoi": "Mặt trận Tổ quốc Việt Nam không có thẩm quyền thực hiện quyền lực nhà nước mang tính cưỡng chế để ban hành pháp luật.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tài liệu nhấn mạnh Mặt trận Tổ quốc không thực hiện quyền lực nhà nước (cưỡng chế) mà hoạt động bằng phương pháp giáo dục, thuyết phục, vận động và đóng vai trò phản biện, giám sát xã hội."
+  },
+  {
+    "ID": 261,
+    "CauHoi": "Nguyên tắc 'Tất cả quyền lực nhà nước thuộc về Nhân dân' cho phép nhân dân thực hiện quyền lực thông qua cả dân chủ trực tiếp và dân chủ đại diện.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Biểu hiện của nguyên tắc này là nhân dân thực hiện quyền lực bằng dân chủ trực tiếp (trưng cầu ý dân) hoặc dân chủ đại diện thông qua việc bầu ra Quốc hội và Hội đồng nhân dân các cấp."
+  },
+  {
+    "ID": 262,
+    "CauHoi": "Bầu cử đại biểu Quốc hội chỉ là quyền lợi của công dân chứ không được coi là trách nhiệm chính trị.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tài liệu khẳng định bầu cử không chỉ là quyền lợi mà còn là trách nhiệm chính trị của công dân trong việc xây dựng bộ máy nhà nước đại diện cho ý chí của mình."
+  },
+  {
+    "ID": 263,
+    "CauHoi": "Người đang chấp hành biện pháp xử lý hành chính đưa vào cơ sở giáo dục bắt buộc thì không được quyền ứng cử đại biểu Quốc hội.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Điều 37 Luật Bầu cử 2015 được trích dẫn, người đang chấp hành biện pháp xử lý hành chính đưa vào cơ sở giáo dục bắt buộc thuộc diện những trường hợp không được ứng cử."
+  },
+  {
+    "ID": 264,
+    "CauHoi": "Trong quá trình kiểm phiếu, Tổ bầu cử có trách nhiệm mời ít nhất 2 cử tri chứng kiến việc mở hòm phiếu và kiểm phiếu.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Phần trình tự bỏ phiếu và kiểm phiếu quy định rõ Tổ bầu cử phải mời 2 cử tri chứng kiến việc mở hòm phiếu và kiểm phiếu để đảm bảo tính minh bạch, công khai."
+  },
+  {
+    "ID": 265,
+    "CauHoi": "Người tự ứng cử đại biểu Quốc hội có thể bỏ qua quy trình hiệp thương của Mặt trận Tổ quốc để được trực tiếp ghi tên vào danh sách bầu cử.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Mọi ứng cử viên, dù là được cơ quan giới thiệu hay tự ứng cử, đều bắt buộc phải trải qua quy trình hiệp thương 3 bước do Mặt trận Tổ quốc chủ trì để sàng lọc và lập danh sách chính thức."
+  },
+  {
+    "ID": 266,
+    "CauHoi": "Người ứng cử không được phép sử dụng lợi ích vật chất hoặc hứa hẹn tặng quà để lôi kéo cử tri trong quá trình vận động bầu cử.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Điều 68 về các hành vi bị cấm trong vận động bầu cử, pháp luật tuyệt đối cấm sử dụng tiền, tài sản, hứa hẹn tặng quà hoặc lợi ích vật chất để mua chuộc, lôi kéo cử tri."
+  },
+  {
+    "ID": 267,
+    "CauHoi": "Mặt trận Tổ quốc Việt Nam có quyền giám sát trình tự bỏ phiếu tại các khu vực bỏ phiếu để bảo đảm đúng 4 nguyên tắc bầu cử.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Trong vai trò giám sát công tác bầu cử, Mặt trận có quyền giám sát toàn bộ quá trình, bao gồm cả việc giám sát trình tự bỏ phiếu tại khu vực bỏ phiếu để đảm bảo nguyên tắc phổ thông, bình đẳng, trực tiếp và bỏ phiếu kín."
+  },
+  {
+    "ID": 268,
+    "CauHoi": "Quốc hội có thẩm quyền bãi bỏ văn bản của Chính phủ nếu phát hiện văn bản đó trái với Hiến pháp và luật.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Trong mối quan hệ giám sát, Quốc hội thực hiện quyền giám sát tối cao và có quyền bãi bỏ văn bản của Chính phủ nếu văn bản đó trái với Hiến pháp, luật do Quốc hội ban hành."
+  },
+  {
+    "ID": 269,
+    "CauHoi": "Dự án Sân bay quốc tế Long Thành là một dự án đặc biệt do Chính phủ tự quyết định chủ trương đầu tư mà không cần trình Quốc hội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tài liệu lấy dự án Sân bay quốc tế Long Thành và Đường sắt tốc độ cao làm ví dụ điển hình cho các dự án quốc gia tiêu tốn ngân sách lớn thuộc thẩm quyền quyết định chủ trương của Quốc hội."
+  },
+  {
+    "ID": 270,
+    "CauHoi": "Đoàn đại biểu Quốc hội là tổ chức tập hợp các đại biểu được bầu ra tại cùng một tỉnh hoặc thành phố trực thuộc trung ương.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Các đại biểu bầu ra tại một tỉnh hoặc thành phố trực thuộc trung ương hợp thành Đoàn đại biểu Quốc hội tại địa phương đó để giữ mối liên hệ chặt chẽ với cử tri nơi mình ứng cử."
+  },
+  {
+    "ID": 271,
+    "CauHoi": "Đảng đoàn Quốc hội là tổ chức Đảng hoạt động độc lập và có quyền thay thế Quốc hội ban hành các đạo luật về chính trị.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Đảng đoàn Quốc hội là tổ chức Đảng trong Quốc hội chịu trách nhiệm bảo đảm quyết sách đi đúng định hướng, nhưng sự lãnh đạo của Đảng không làm thay chức năng của Quốc hội. Mọi chủ trương phải được Quốc hội thảo luận và thông qua theo trình tự pháp lý mới thành luật."
+  },
+  {
+    "ID": 272,
+    "CauHoi": "Đại biểu Quốc hội có quyền tự mình kiến nghị về dự án luật ra trước Quốc hội.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo quyền hạn của Đại biểu Quốc hội, đại biểu có quyền trình dự án luật, tức là tự mình hoặc cùng các đại biểu khác trình kiến nghị về luật, dự án luật ra trước Quốc hội."
+  },
+  {
+    "ID": 273,
+    "CauHoi": "Kiểm toán nhà nước là một cơ quan chuyên môn trực thuộc Chính phủ nhằm hỗ trợ quản lý ngân sách nhà nước.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Kiểm toán nhà nước là cơ quan do Quốc hội thành lập, đóng vai trò là công cụ đắc lực giúp Quốc hội thực hiện chức năng giám sát việc quản lý, sử dụng tài chính, tài sản công độc lập với Chính phủ."
+  },
+  {
+    "ID": 274,
+    "CauHoi": "Chủ tịch nước có thẩm quyền tiếp nhận đại sứ đặc mệnh toàn quyền của nước ngoài tại Việt Nam.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đại diện cho quốc gia về đối ngoại, Chủ tịch nước thực hiện các nghi lễ cao nhất bao gồm việc tiếp nhận đại sứ đặc mệnh toàn quyền của các nước đến nhận nhiệm kỳ tại Việt Nam."
+  },
+  {
+    "ID": 275,
+    "CauHoi": "Chủ tịch nước có quyền tự mình quyết định bổ nhiệm các Phó Thủ tướng và Bộ trưởng mà không cần Quốc hội thông qua nghị quyết.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Thẩm quyền của Chủ tịch nước trong việc bổ nhiệm, miễn nhiệm Phó Thủ tướng, Bộ trưởng phải dựa trên căn cứ là Nghị quyết của Quốc hội đã phê chuẩn các chức danh này."
+  },
+  {
+    "ID": 276,
+    "CauHoi": "Hiến pháp 1946 thiết lập mô hình Nguyên thủ quốc gia quyền lực, trong đó Chủ tịch nước không phải chịu trách nhiệm trước Nghị viện.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Hiến pháp 1946, Chủ tịch nước có quyền lực rất lớn, không chịu trách nhiệm trước Nghị viện (trừ tội phản quốc) và có quyền bác bỏ đạo luật hoặc giải tán Nghị viện trong một số trường hợp."
+  },
+  {
+    "ID": 277,
+    "CauHoi": "Hội đồng Quốc phòng và An ninh làm việc theo chế độ thủ trưởng, trong đó Chủ tịch Hội đồng có quyền quyết định tuyệt đối mọi vấn đề.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Nguyên tắc hoạt động của Hội đồng Quốc phòng và An ninh là làm việc theo chế độ tập thể và quyết định theo đa số, không phải theo chế độ thủ trưởng."
+  },
+  {
+    "ID": 278,
+    "CauHoi": "Trong tình trạng chiến tranh mà Quốc hội không thể họp được, Hội đồng Quốc phòng và An ninh có thẩm quyền trình Ủy ban Thường vụ Quốc hội quyết định tình trạng chiến tranh.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tài liệu quy định nhiệm vụ của HĐQP&AN trong thời chiến là trình Quốc hội quyết định tình trạng chiến tranh. Nếu Quốc hội không thể họp được thì Hội đồng sẽ trình Ủy ban Thường vụ Quốc hội quyết định."
+  },
+  {
+    "ID": 279,
+    "CauHoi": "Cơ cấu nhân sự của Chính phủ bao gồm Thủ tướng, các Phó Thủ tướng, Bộ trưởng, Thủ trưởng cơ quan ngang Bộ và Chủ tịch UBND các tỉnh.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Thành phần nhân sự của Chính phủ theo Hiến pháp 2013 chỉ bao gồm Thủ tướng Chính phủ, các Phó Thủ tướng, các Bộ trưởng và Thủ trưởng cơ quan ngang Bộ. Chủ tịch UBND cấp tỉnh thuộc chính quyền địa phương, không phải thành viên Chính phủ."
+  },
+  {
+    "ID": 280,
+    "CauHoi": "Thanh tra Chính phủ và Ngân hàng Nhà nước Việt Nam là các Cơ quan ngang Bộ, người đứng đầu các cơ quan này là thành viên Chính phủ.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Trong cơ cấu bộ máy Chính phủ, có 04 Cơ quan ngang Bộ là Văn phòng CP, Thanh tra CP, Ngân hàng Nhà nước và Ủy ban Dân tộc. Người đứng đầu các cơ quan này có vị trí tương đương Bộ trưởng và là thành viên Chính phủ."
+  },
+  {
+    "ID": 281,
+    "CauHoi": "Trong phiên họp Chính phủ, nếu tỷ lệ biểu quyết ngang nhau, quyết định cuối cùng sẽ do Ủy ban Thường vụ Quốc hội phân xử.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo quy chế làm việc của Chính phủ, nếu biểu quyết ngang nhau thì quyết định cuối cùng được thực hiện theo ý kiến mà Thủ tướng Chính phủ đã biểu quyết tán thành."
+  },
+  {
+    "ID": 282,
+    "CauHoi": "Thủ tướng Chính phủ có quyền ban hành Quyết định, Chỉ thị để lãnh đạo, điều hành công việc của hệ thống hành chính nhà nước.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Trong hoạt động cá nhân, Thủ tướng điều hành bằng việc ban hành các Quyết định, Chỉ thị nhằm lãnh đạo hệ thống hành chính từ trung ương đến địa phương."
+  },
+  {
+    "ID": 283,
+    "CauHoi": "Tòa án nhân dân có thẩm quyền xem xét và quyết định áp dụng các biện pháp xử lý hành chính như đưa người vi phạm vào cơ sở cai nghiện bắt buộc.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Một trong các nhiệm vụ cụ thể của Tòa án là xử lý vi phạm hành chính, bao gồm việc xem xét quyết định áp dụng biện pháp hành chính như đưa vào cơ sở giáo dục bắt buộc hoặc cai nghiện bắt buộc."
+  },
+  {
+    "ID": 284,
+    "CauHoi": "Mọi bản án của hệ thống Tòa án tại Việt Nam đều bắt buộc phải mở đầu bằng cụm từ \"Nhân danh Tòa án nhân dân tối cao\".",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tòa án thực hiện quyền lực tư pháp quốc gia, do đó phán quyết nhân danh Nhà nước và mọi bản án đều bắt đầu bằng cụm từ 'Nhân danh nước Cộng hòa xã hội chủ nghĩa Việt Nam'."
+  },
+  {
+    "ID": 285,
+    "CauHoi": "Người tham gia tố tụng tại Tòa án có quyền sử dụng tiếng nói và chữ viết của dân tộc mình nếu có phiên dịch hỗ trợ.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Nguyên tắc dùng tiếng nói và chữ viết quy định tiếng Việt là ngôn ngữ chính, nhưng người tham gia tố tụng có quyền dùng tiếng nói, chữ viết dân tộc mình thông qua phiên dịch để bảo đảm quyền bình đẳng."
+  },
+  {
+    "ID": 286,
+    "CauHoi": "Nhiệm kỳ đầu của Thẩm phán là 05 năm, và nếu được bổ nhiệm lại, các nhiệm kỳ tiếp theo sẽ kéo dài 10 năm.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Luật quy định nhiệm kỳ Thẩm phán nhằm tạo áp lực phấn đấu: nhiệm kỳ đầu tiên là 5 năm, từ nhiệm kỳ tiếp theo nếu được bổ nhiệm lại sẽ là 10 năm."
+  },
+  {
+    "ID": 287,
+    "CauHoi": "Cán bộ đang công tác trong ngành Công an hoặc Viện kiểm sát được ưu tiên lựa chọn làm Hội thẩm nhân dân để tăng cường tính chuyên môn pháp lý.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Người đang là cán bộ công chức ngành Công an, VKS, Tòa án hoặc Thi hành án thường KHÔNG được chọn làm Hội thẩm nhân dân để đảm bảo tính khách quan và tránh tình trạng 'người nhà' xét xử nhau."
+  },
+  {
+    "ID": 288,
+    "CauHoi": "Tòa án nhân dân cấp cao có nhiệm vụ chính là thực hiện thủ tục Giám đốc thẩm và Tái thẩm đối với tất cả các bản án bị kháng nghị trên toàn quốc.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Nhiệm vụ Giám đốc thẩm, tái thẩm đối với các bản án trên toàn quốc thuộc về Tòa án nhân dân tối cao. Tòa án nhân dân cấp cao chủ yếu tập trung vào công tác xét xử phúc thẩm."
+  },
+  {
+    "ID": 289,
+    "CauHoi": "Viện kiểm sát nhân dân có quyền kiểm sát việc cơ quan Công an tiếp nhận và giải quyết tố giác, tin báo về tội phạm.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Trong công tác kiểm sát hình sự, Viện kiểm sát có thẩm quyền kiểm sát ngay từ giai đoạn đầu, bao gồm việc tiếp nhận, giải quyết tố giác, tin báo tội phạm của cơ quan chức năng để chống bỏ lọt tội phạm."
+  },
+  {
+    "ID": 290,
+    "CauHoi": "Cơ quan điều tra của Viện kiểm sát nhân dân tối cao có thẩm quyền tiến hành điều tra các sai phạm của điều tra viên thuộc Bộ Công an nếu hành vi đó xâm phạm hoạt động tư pháp.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Cơ quan điều tra của VKSND tối cao là cơ quan chuyên biệt có quyền điều tra các tội phạm xâm phạm hoạt động tư pháp và tội phạm tham nhũng chức vụ xảy ra trong chính các cơ quan tư pháp (như Công an, Tòa án)."
+  },
+  {
+    "ID": 291,
+    "CauHoi": "Hội đồng thi tuyển chọn Kiểm sát viên do Viện kiểm sát nhân dân tối cao thành lập chỉ bao gồm các lãnh đạo chuyên môn trong ngành Kiểm sát.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Hội đồng thi tuyển chọn Kiểm sát viên không chỉ có lãnh đạo VKSND tối cao mà còn bao gồm đại diện Bộ Quốc phòng, Bộ Nội vụ và Trung ương Mặt trận Tổ quốc Việt Nam để bảo đảm khách quan."
+  },
+  {
+    "ID": 292,
+    "CauHoi": "Viện trưởng Viện kiểm sát nhân dân tối cao có nhiệm kỳ linh hoạt, làm việc cho đến khi nghỉ hưu và không phụ thuộc vào nhiệm kỳ của Quốc hội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Nhiệm kỳ của Viện trưởng VKSND tối cao gắn liền và đi theo nhiệm kỳ của Quốc hội (khi QH hết nhiệm kỳ thì Viện trưởng tiếp tục làm việc đến khi QH khóa mới bầu ra người thay thế)."
+  },
+  {
+    "ID": 293,
+    "CauHoi": "Hội đồng nhân dân thành phố Hà Nội và Thành phố Hồ Chí Minh được quy định số lượng đại biểu tối đa lớn hơn so với các tỉnh thành khác.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Do đặc thù quy mô dân số và tính chất đô thị đặc biệt, luật quy định số lượng đại biểu HĐND của Hà Nội và TP.HCM lên tới 125 đại biểu, cao hơn so với chính quyền địa phương cấp tỉnh khác."
+  },
+  {
+    "ID": 294,
+    "CauHoi": "Chủ tịch và Phó Chủ tịch Hội đồng nhân dân cấp xã bắt buộc phải làm việc theo chế độ kiêm nhiệm để tiết kiệm ngân sách địa phương.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo cơ cấu tổ chức HĐND cấp xã, Thường trực HĐND cấp xã gồm Chủ tịch và 01 Phó Chủ tịch thường hoạt động theo chế độ chuyên trách chứ không bắt buộc kiêm nhiệm."
+  },
+  {
+    "ID": 295,
+    "CauHoi": "Kể từ năm 2026, Hội đồng nhân dân cấp tỉnh có khả năng truy cập hệ thống quản trị để giám sát tiến độ giải ngân đầu tư công theo thời gian thực.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tài liệu cập nhật mô hình hoạt động đến 2026 cho thấy HĐND không chỉ đợi báo cáo giấy mà có thể giám sát bằng dữ liệu thời gian thực (Real-time monitoring) thông qua hệ thống điện tử đối với tiến độ giải ngân và kiến nghị cử tri."
+  },
+  {
+    "ID": 296,
+    "CauHoi": "Ủy ban nhân dân cấp tỉnh có thẩm quyền ban hành văn bản quy phạm pháp luật dưới hình thức Quyết định.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Là 'đầu tàu' quản lý hành chính địa phương, Ủy ban nhân dân cấp tỉnh có quyền ban hành văn bản quy phạm pháp luật dưới hình thức các Quyết định để quản lý nhà nước tại địa phương."
+  },
+  {
+    "ID": 297,
+    "CauHoi": "Mọi thành viên của Ủy ban nhân dân các cấp đều bắt buộc phải là đại biểu Hội đồng nhân dân cùng cấp được bầu ra.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tài liệu khẳng định rõ: 'Thành viên của Ủy ban nhân dân không nhất thiết là đại biểu Hội đồng nhân dân'. Họ do Chủ tịch UBND giới thiệu để HĐND bầu nhưng không bắt buộc phải mang tư cách đại biểu HĐND."
+  },
+  {
+    "ID": 298,
+    "CauHoi": "Hoạt động giám sát của Hội đồng nhân dân đối với Ủy ban nhân dân bao gồm việc có thể lấy phiếu tín nhiệm và bỏ phiếu tín nhiệm đối với các thành viên UBND.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Lấy phiếu và bỏ phiếu tín nhiệm đối với chức danh do HĐND bầu (trong đó có Chủ tịch, Phó Chủ tịch, Ủy viên UBND) là một hình thức giám sát tối cao để kiểm soát năng lực và trách nhiệm tại địa phương."
+  },
+  {
+    "ID": 299,
+    "CauHoi": "Các Ban của Hội đồng nhân dân cấp xã không tổ chức bộ máy chuyên sâu thẩm tra kỹ thuật pháp lý như cấp tỉnh mà chủ yếu tập trung thảo luận trực tiếp tại kỳ họp.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo bảng so sánh hoạt động, HĐND cấp xã có tính chuyên môn thấp hơn, bộ máy giúp việc mỏng nên việc thẩm tra không đi sâu vào kỹ thuật pháp lý phức tạp như cấp tỉnh, mà chủ yếu thảo luận trực tiếp tại các kỳ họp để giải quyết sự vụ."
+  },
+  {
+    "ID": 300,
+    "CauHoi": "Việc phân quyền cho chính quyền địa phương có thể do Chủ tịch Ủy ban nhân dân cấp tỉnh tự mình quyết định thực hiện đối với cấp dưới.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Hoạt động Phân quyền bắt buộc chủ thể duy nhất có quyền thực hiện là Quốc hội (thông qua luật hoặc nghị quyết). Chủ tịch UBND chỉ có quyền thực hiện việc Phân cấp hoặc Ủy quyền, không có thẩm quyền Phân quyền."
+  },
+  {
+    "ID": 301,
+    "CauHoi": "Luật Hiến pháp điều chỉnh các quan hệ xã hội trong lĩnh vực chính trị, bao gồm việc xác lập bản chất nhà nước và nguồn gốc quyền lực nhà nước.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo nội dung bài học, nhóm quan hệ chính trị thuộc đối tượng điều chỉnh của Luật Hiến pháp bao gồm việc xác lập bản chất nhà nước (nhà nước của dân, do dân, vì dân), nguồn gốc quyền lực nhà nước, và vai trò lãnh đạo của Đảng Cộng sản Việt Nam."
+  },
+  {
+    "ID": 302,
+    "CauHoi": "Tính toàn diện của đối tượng điều chỉnh Luật Hiến pháp thể hiện ở việc nó chỉ giới hạn trong lĩnh vực tổ chức bộ máy nhà nước.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tính toàn diện của Luật Hiến pháp thể hiện ở chỗ đối tượng điều chỉnh của nó bao trùm tất cả các lĩnh vực của đời sống xã hội, từ chính trị, kinh tế, văn hóa đến quyền con người và tổ chức bộ máy nhà nước, chứ không chỉ giới hạn trong một lĩnh vực."
+  },
+  {
+    "ID": 303,
+    "CauHoi": "Quy phạm định nghĩa trong Luật Hiến pháp chủ yếu dùng để xác lập các nguyên tắc tổ chức và hoạt động của bộ máy nhà nước.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Quy phạm định nghĩa dùng để xác định các khái niệm (ví dụ: về Thủ đô, về bản chất Nhà nước). Quy phạm dùng để xác lập các nguyên tắc tổ chức và hoạt động của bộ máy nhà nước được gọi là Quy phạm nguyên tắc."
+  },
+  {
+    "ID": 304,
+    "CauHoi": "Luật Quốc tịch và Luật Bầu cử đại biểu Quốc hội là các văn bản được coi là nguồn của ngành Luật Hiến pháp.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Không phải toàn bộ văn bản luật đều là nguồn, nhưng các đạo luật chứa đựng quy phạm điều chỉnh các quan hệ xã hội thuộc đối tượng của Luật Hiến pháp như Luật Quốc tịch, Luật Bầu cử, Luật Tổ chức Quốc hội... được coi là nguồn của ngành luật này."
+  },
+  {
+    "ID": 305,
+    "CauHoi": "Mọi văn bản dưới luật do Chính phủ hoặc Ủy ban Thường vụ Quốc hội ban hành đều không bao giờ được coi là nguồn của Luật Hiến pháp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tài liệu ghi nhận rõ các văn bản dưới luật như nghị quyết của Ủy ban Thường vụ Quốc hội, lệnh của Chủ tịch nước, hoặc nghị định của Chính phủ vẫn là nguồn của Luật Hiến pháp nếu chúng có nội dung liên quan đến tổ chức quyền lực nhà nước hoặc quyền công dân."
+  },
+  {
+    "ID": 306,
+    "CauHoi": "Luật Hiến pháp đóng vai trò là căn cứ liên kết, thiết lập các nguyên tắc chung cho tất cả các ngành luật khác trong hệ thống pháp luật.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Với vị trí là ngành luật chủ đạo, Luật Hiến pháp đứng ở trung tâm và tạo nền tảng tư tưởng, pháp lý (căn cứ liên kết) để từ đó các ngành luật khác như Dân sự, Hình sự, Hành chính được xây dựng."
+  },
+  {
+    "ID": 307,
+    "CauHoi": "Sự xuất hiện của Hiến pháp trong lịch sử không liên quan đến phương thức sản xuất tư bản chủ nghĩa.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Sự ra đời của Hiến pháp có tiền đề kinh tế - xã hội xuất phát từ sự xuất hiện của phương thức sản xuất tư bản chủ nghĩa, khi giai cấp tư sản đòi hỏi quyền tự do kinh doanh và sở hữu tài sản phải được bảo vệ bằng pháp luật."
+  },
+  {
+    "ID": 308,
+    "CauHoi": "Thuyết Tam quyền phân lập và thuyết Khế ước xã hội là những nền tảng tư tưởng quan trọng cho sự ra đời của Hiến pháp.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Các học thuyết chính trị - pháp lý của Montesquieu (Tam quyền phân lập) và Rousseau (Khế ước xã hội) đã đặt nền móng tư tưởng cho việc giới hạn quyền lực nhà nước bằng một bản Hiến pháp thành văn."
+  },
+  {
+    "ID": 309,
+    "CauHoi": "Bản Hiến pháp Nga năm 1918 là kiểu Hiến pháp mới khẳng định quyền lực nhà nước thuộc về giai cấp tư sản.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Hiến pháp Nga 1918 là sự ra đời của Hiến pháp XHCN, khẳng định quyền lực thuộc về giai cấp công nhân và nhân dân lao động, không phải giai cấp tư sản."
+  },
+  {
+    "ID": 310,
+    "CauHoi": "Để thông qua Hiến pháp tại Quốc hội Việt Nam, cần có ít nhất 2/3 tổng số đại biểu Quốc hội biểu quyết tán thành.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Quy trình làm Hiến pháp quy định việc thông qua Hiến pháp hoặc sửa đổi Hiến pháp đòi hỏi đa số phiếu tuyệt đối là ít nhất 2/3 tổng số đại biểu Quốc hội biểu quyết tán thành, khác với luật thông thường chỉ cần quá nửa."
+  },
+  {
+    "ID": 311,
+    "CauHoi": "Dự thảo Hiến pháp bắt buộc phải được công bố rộng rãi để lấy ý kiến nhân dân trước khi Quốc hội thảo luận và thông qua.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo bước 2 trong quy trình, dự thảo Hiến pháp phải được công bố rộng rãi để lấy ý kiến nhân dân, thể hiện quyền làm chủ của nhân dân và tạo tính chính danh cho bản Hiến pháp."
+  },
+  {
+    "ID": 312,
+    "CauHoi": "Tòa án nhân dân tối cao có thẩm quyền giám sát tối cao và bãi bỏ các văn bản của Chính phủ nếu trái Hiến pháp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tại Việt Nam, thẩm quyền giám sát tối cao và quyền bãi bỏ văn bản của Chính phủ, Chủ tịch nước, TAND tối cao, VKSND tối cao trái với Hiến pháp thuộc về Quốc hội, không phải của Tòa án nhân dân tối cao."
+  },
+  {
+    "ID": 313,
+    "CauHoi": "Trong quá trình hoạt động, Tòa án và Viện kiểm sát có trách nhiệm phát hiện các quy định trái Hiến pháp để kiến nghị cơ quan có thẩm quyền sửa đổi.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Cơ chế bảo vệ Hiến pháp mang tính phi tập trung ở Việt Nam quy định các cơ quan tư pháp (Tòa án, Viện kiểm sát) cũng có trách nhiệm bảo vệ Hiến pháp bằng cách phát hiện các văn bản trái luật và kiến nghị xử lý."
+  },
+  {
+    "ID": 314,
+    "CauHoi": "Hiến pháp năm 1992 là bản Hiến pháp của thời kỳ quá độ lên chủ nghĩa xã hội trong cơ chế quản lý quan liêu bao cấp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Hiến pháp năm 1980 mới là bản Hiến pháp mang đậm dấu ấn cơ chế tập trung quan liêu bao cấp. Hiến pháp năm 1992 là bản Hiến pháp của thời kỳ đầu thực hiện công cuộc Đổi mới."
+  },
+  {
+    "ID": 315,
+    "CauHoi": "Một trong những đặc điểm của lịch sử lập hiến Việt Nam là tính kế thừa, trong đó các bản sau tiếp tục phát huy tư tưởng dân chủ của Hiến pháp 1946.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đặc điểm chung của lịch sử lập hiến Việt Nam thể hiện tính kế thừa rất rõ, đặc biệt là kế thừa những giá trị cốt lõi và tư tưởng dân chủ từ bản Hiến pháp đầu tiên năm 1946."
+  },
+  {
+    "ID": 316,
+    "CauHoi": "Tính phổ quát của quyền con người có nghĩa là các quyền này chỉ được áp dụng cho những người có quốc tịch Việt Nam.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tính phổ quát của quyền con người quy định quyền con người thuộc về mọi thành viên của gia đình nhân loại, không phân biệt quốc tịch. Quyền áp dụng riêng cho người có quốc tịch Việt Nam gọi là quyền công dân."
+  },
+  {
+    "ID": 317,
+    "CauHoi": "Quyền con người tại Việt Nam được thực hiện trong sự gắn kết hài hòa giữa lợi ích cá nhân và lợi ích cộng đồng, dân tộc.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đây là đặc điểm riêng (tính giai cấp và tính dân tộc) của Hiến pháp Việt Nam về quyền con người, trong đó quyền của cá nhân không tách rời nghĩa vụ đối với Nhà nước và cộng đồng."
+  },
+  {
+    "ID": 318,
+    "CauHoi": "Nghĩa vụ công nhận (Recognize) của Nhà nước đối với quyền con người đồng nghĩa với việc Nhà nước ban ơn các quyền này cho người dân.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Nghĩa vụ công nhận đòi hỏi Nhà nước thừa nhận quyền con người là giá trị khách quan, vốn có của con người từ khi sinh ra, chứ tuyệt đối không phải là sự ban ơn của chính quyền."
+  },
+  {
+    "ID": 319,
+    "CauHoi": "Trách nhiệm tôn trọng (Respect) yêu cầu các cơ quan công quyền không được can thiệp tùy tiện vào việc thụ hưởng quyền của cá nhân.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Nghĩa vụ tôn trọng (Respect) quy định Nhà nước không được can thiệp trái pháp luật vào đời sống và việc thụ hưởng quyền của cá nhân; sự hạn chế quyền chỉ được phép thực hiện bằng Luật trong các trường hợp cực kỳ cần thiết."
+  },
+  {
+    "ID": 320,
+    "CauHoi": "Việc hạn chế quyền con người, quyền công dân có thể được ban hành tùy ý bởi Ủy ban nhân dân cấp tỉnh thông qua các Quyết định.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Nguyên tắc tại Khoản 2 Điều 14 Hiến pháp 2013 nêu rõ quyền con người, quyền công dân chỉ có thể bị hạn chế theo quy định của \"Luật\" (do Quốc hội ban hành), do đó UBND không có quyền này."
+  },
+  {
+    "ID": 321,
+    "CauHoi": "Hệ thống chính trị nước Cộng hòa XHCN Việt Nam vận hành theo cơ chế Đảng lãnh đạo, Nhà nước quản lý, Nhân dân làm chủ.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tài liệu ghi nhận rõ cơ chế vận hành của hệ thống chính trị Việt Nam là sự phối hợp giữa 3 thành tố: Đảng lãnh đạo (bằng đường lối), Nhà nước quản lý (bằng pháp luật) và Nhân dân làm chủ."
+  },
+  {
+    "ID": 322,
+    "CauHoi": "Mặt trận Tổ quốc Việt Nam là cơ quan có thẩm quyền ban hành các nghị định để quản lý xã hội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Mặt trận Tổ quốc Việt Nam không thực hiện quyền lực nhà nước và không có quyền ban hành pháp luật (nghị định). Mặt trận hoạt động bằng phương pháp giáo dục, thuyết phục, vận động và giám sát."
+  },
+  {
+    "ID": 323,
+    "CauHoi": "Tập hợp, phát huy sức mạnh đại đoàn kết toàn dân tộc là một trong những chức năng chủ yếu của Mặt trận Tổ quốc Việt Nam.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tài liệu nêu rõ Mặt trận đóng vai trò là trung tâm đoàn kết mọi người Việt Nam không phân biệt thành phần xã hội, tôn giáo, thông qua các cuộc vận động và phong trào thi đua."
+  },
+  {
+    "ID": 324,
+    "CauHoi": "Theo nguyên tắc pháp quyền xã hội chủ nghĩa, Đảng Cộng sản Việt Nam hoạt động độc lập và không phải tuân thủ Hiến pháp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 3 Điều 4 Hiến pháp khẳng định rõ mọi hoạt động của Đảng và các tổ chức đều phải nằm trong khuôn khổ Hiến pháp và pháp luật. Không có chủ thể nào đứng trên pháp luật."
+  },
+  {
+    "ID": 325,
+    "CauHoi": "Công dân đủ 18 tuổi trở lên có quyền bầu cử và đủ 21 tuổi trở lên có quyền ứng cử đại biểu Quốc hội, đại biểu HĐND.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Điều 27 Hiến pháp 2013 và các quy định của Luật Bầu cử, độ tuổi để công dân được thực hiện quyền bầu cử là đủ 18 tuổi, và quyền ứng cử là đủ 21 tuổi."
+  },
+  {
+    "ID": 326,
+    "CauHoi": "Cử tri có thể nhờ người khác viết và bỏ hộ phiếu bầu trong mọi trường hợp nếu họ thông báo trước với Tổ bầu cử.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Nguyên tắc trực tiếp và bỏ phiếu kín yêu cầu cử tri tự mình bỏ phiếu. Việc nhờ người khác chỉ được pháp luật cho phép trong các ngoại lệ như người khuyết tật hoặc lý do đặc biệt không thể tự viết, chứ không áp dụng trong mọi trường hợp."
+  },
+  {
+    "ID": 327,
+    "CauHoi": "Người đang bị khởi tố bị can thuộc diện không được quyền ứng cử đại biểu Quốc hội và Hội đồng nhân dân.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Điều 37 Luật Bầu cử 2015, người đang bị khởi tố bị can là một trong những trường hợp bị hạn chế, không được ứng cử."
+  },
+  {
+    "ID": 328,
+    "CauHoi": "Quy trình hiệp thương trong bầu cử do Hội đồng bầu cử quốc gia chủ trì qua 3 bước.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Mặt trận Tổ quốc Việt Nam mới là cơ quan có thẩm quyền chủ trì và tổ chức hiệp thương qua 3 bước để thỏa thuận cơ cấu, sàng lọc và lập danh sách người ứng cử."
+  },
+  {
+    "ID": 329,
+    "CauHoi": "Thời gian vận động bầu cử bắt buộc phải kết thúc trước thời điểm bắt đầu bỏ phiếu 24 giờ.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Pháp luật quy định thời gian vận động bầu cử phải kết thúc trước thời điểm bắt đầu bỏ phiếu 24 giờ. Mọi hành vi vận động sau mốc thời gian này là vi phạm pháp luật."
+  },
+  {
+    "ID": 330,
+    "CauHoi": "Quốc hội là cơ quan duy nhất có thẩm quyền ban hành Hiến pháp và các đạo luật tại Việt Nam.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Chức năng lập hiến và lập pháp là chức năng độc quyền của Quốc hội, không cơ quan nhà nước nào khác có quyền ban hành Hiến pháp hay đạo luật."
+  },
+  {
+    "ID": 331,
+    "CauHoi": "Ủy ban Thường vụ Quốc hội là cơ quan hành chính hậu cần phục vụ cho mọi hoạt động của Quốc hội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Ủy ban Thường vụ Quốc hội là cơ quan thường trực của Quốc hội. Cơ quan hành chính, hậu cần phục vụ cho hoạt động của Quốc hội là Văn phòng Quốc hội."
+  },
+  {
+    "ID": 332,
+    "CauHoi": "Luật và nghị quyết thông thường của Quốc hội cần được quá nửa tổng số đại biểu biểu quyết tán thành để có giá trị pháp lý.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo nguyên tắc quyết định theo đa số, các dự án luật và nghị quyết thông thường chỉ cần trên 50% (quá nửa) tổng số đại biểu Quốc hội tán thành là được thông qua."
+  },
+  {
+    "ID": 333,
+    "CauHoi": "Đại biểu Quốc hội có quyền miễn trừ về phát ngôn, không bị truy cứu trách nhiệm pháp lý về ý kiến phát biểu tại kỳ họp kể cả khi tiết lộ bí mật nhà nước.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Quyền miễn trừ về phát ngôn có ngoại lệ. Đại biểu được tự do phát biểu nhưng nếu ý kiến đó tiết lộ bí mật nhà nước thì hành vi đó vẫn bị xử lý theo pháp luật."
+  },
+  {
+    "ID": 334,
+    "CauHoi": "Chủ tịch nước có quyền đề nghị Quốc hội bầu, miễn nhiệm, bãi nhiệm Thủ tướng Chính phủ, Chánh án TAND tối cao và Viện trưởng VKSND tối cao.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Nhóm quyền hạn liên quan đến hành pháp và nhân sự cao cấp quy định Chủ tịch nước có thẩm quyền đề nghị Quốc hội xem xét bầu hoặc bãi nhiệm các chức danh đứng đầu các cơ quan này."
+  },
+  {
+    "ID": 335,
+    "CauHoi": "Chủ tịch nước có quyền tự mình bác bỏ hoàn toàn Pháp lệnh của Ủy ban Thường vụ Quốc hội nếu không đồng tình.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Chủ tịch nước chỉ có quyền đề nghị Ủy ban Thường vụ Quốc hội xem xét lại pháp lệnh trong 10 ngày. Nếu UBTVQH vẫn giữ nguyên mà Chủ tịch nước không đồng ý thì vấn đề sẽ được trình ra Quốc hội quyết định, chứ Chủ tịch nước không được tự ý bác bỏ."
+  },
+  {
+    "ID": 336,
+    "CauHoi": "Danh sách các thành viên Hội đồng Quốc phòng và An ninh do Chủ tịch nước đề xuất và phải được Quốc hội phê chuẩn.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tài liệu ghi rõ cơ cấu của Hội đồng Quốc phòng và An ninh không do Chủ tịch nước đơn phương quyết định tuyệt đối mà danh sách thành viên phải được trình để Quốc hội phê chuẩn."
+  },
+  {
+    "ID": 337,
+    "CauHoi": "Tất cả các chức danh trong cơ cấu nhân sự của Chính phủ bao gồm cả Chủ tịch Ủy ban nhân dân cấp tỉnh.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Thành phần nhân sự của Chính phủ theo Hiến pháp chỉ bao gồm Thủ tướng, Phó Thủ tướng, Bộ trưởng và Thủ trưởng cơ quan ngang Bộ. Chủ tịch UBND cấp tỉnh thuộc hệ thống chính quyền địa phương, không phải thành viên Chính phủ."
+  },
+  {
+    "ID": 338,
+    "CauHoi": "Thủ tướng Chính phủ có thẩm quyền đình chỉ việc thi hành hoặc bãi bỏ văn bản của Bộ trưởng, Chủ tịch UBND cấp tỉnh trái với pháp luật.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Trong hoạt động điều hành cá nhân, Thủ tướng là người đứng đầu hệ thống hành chính, có thẩm quyền kiểm tra và bãi bỏ các văn bản sai trái của cấp dưới."
+  },
+  {
+    "ID": 339,
+    "CauHoi": "Trong phiên họp Chính phủ, nếu biểu quyết ngang nhau thì quyết định cuối cùng được thực hiện theo ý kiến mà Thủ tướng Chính phủ đã biểu quyết tán thành.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Quy chế làm việc của Chính phủ quy định cách thức ra quyết định tập thể: quyết định theo đa số, nhưng nếu số phiếu ngang nhau thì quyền quyết định sẽ thuộc về phe có ý kiến của Thủ tướng."
+  },
+  {
+    "ID": 340,
+    "CauHoi": "Tòa án nhân dân tối cao là cấp trực tiếp xét xử sơ thẩm đối với các vụ án hình sự đặc biệt nghiêm trọng có yếu tố nước ngoài.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tòa án nhân dân tối cao là cơ quan xét xử cao nhất, chỉ tập trung làm nhiệm vụ Giám đốc thẩm, tái thẩm và tổng kết án lệ, không làm nhiệm vụ xét xử sơ thẩm."
+  },
+  {
+    "ID": 341,
+    "CauHoi": "Mọi bản án của Tòa án nhân dân đều bắt buộc phải mở đầu bằng cụm từ \"Nhân danh nước Cộng hòa xã hội chủ nghĩa Việt Nam\".",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đây là đặc điểm của hoạt động xét xử, thể hiện việc Tòa án thực hiện quyền tư pháp quốc gia, mọi phán quyết đều nhân danh Nhà nước."
+  },
+  {
+    "ID": 342,
+    "CauHoi": "Ủy ban Thẩm phán được tổ chức tại Tòa án nhân dân cấp huyện/khu vực để thảo luận tập thể các vụ án phức tạp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo cơ cấu tổ chức, Ủy ban Thẩm phán chỉ được tổ chức từ cấp Tòa án nhân dân tỉnh trở lên. Ở cấp Tòa án cơ sở (huyện/khu vực) không tổ chức Ủy ban Thẩm phán."
+  },
+  {
+    "ID": 343,
+    "CauHoi": "Cơ quan điều tra của Viện kiểm sát nhân dân tối cao có thẩm quyền điều tra các tội phạm xâm phạm hoạt động tư pháp và tội phạm tham nhũng trong hoạt động tư pháp.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đây là cơ quan điều tra chuyên biệt của ngành Kiểm sát, đảm nhận nhiệm vụ điều tra các sai phạm của chính các cán bộ trong hệ thống tư pháp nhằm đảm bảo tính khách quan."
+  },
+  {
+    "ID": 344,
+    "CauHoi": "Viện trưởng Viện kiểm sát nhân dân tối cao có thẩm quyền bổ nhiệm tất cả các ngạch Kiểm sát viên, bao gồm cả ngạch Kiểm sát viên tối cao.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Viện trưởng VKSND tối cao bổ nhiệm các ngạch Cao cấp, Trung cấp, Sơ cấp. Riêng Kiểm sát viên VKSND tối cao do Chủ tịch nước trực tiếp bổ nhiệm."
+  },
+  {
+    "ID": 345,
+    "CauHoi": "Chính phủ có thẩm quyền ban hành Nghị quyết để phân quyền cho chính quyền địa phương cấp tỉnh.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Hoạt động phân quyền chỉ có một chủ thể duy nhất có quyền thực hiện là Quốc hội, thông qua việc ban hành luật hoặc nghị quyết của Quốc hội."
+  },
+  {
+    "ID": 346,
+    "CauHoi": "Phân cấp trong hoạt động của chính quyền địa phương là việc giao quyền thực hiện một nhiệm vụ một cách thường xuyên, liên tục và ổn định.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đây là đặc điểm đặc trưng của hoạt động phân cấp: giao quyền để thực hiện một cách liên tục, ổn định và thường xuyên, khác với sự tạm thời của ủy quyền."
+  },
+  {
+    "ID": 347,
+    "CauHoi": "Tại các thành phố lớn áp dụng mô hình chính quyền đô thị, Ủy ban nhân dân cấp phường hoạt động theo chế độ thủ trưởng.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tại nơi không tổ chức Hội đồng nhân dân cấp phường, Ủy ban nhân dân cấp đó không còn là cơ quan chấp hành mà sẽ hoạt động theo chế độ thủ trưởng dưới dạng cơ quan hành chính nhà nước cấp dưới."
+  },
+  {
+    "ID": 348,
+    "CauHoi": "Hội đồng nhân dân cấp xã hiện nay theo quy định có 3 Ban chuyên môn: Ban Pháp chế, Ban Kinh tế - Ngân sách và Ban Văn hóa - Xã hội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Để tinh gọn biên chế, cơ cấu tổ chức Hội đồng nhân dân cấp xã chỉ có 2 ban cơ bản là Ban Pháp chế và Ban Kinh tế - Xã hội."
+  },
+  {
+    "ID": 349,
+    "CauHoi": "Lấy phiếu tín nhiệm và bỏ phiếu tín nhiệm đối với các chức danh do mình bầu ra là một quyền hạn giám sát tối cao của Hội đồng nhân dân.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đây là công cụ mạnh mẽ nhất trong nhóm quyền hạn xây dựng chính quyền của HĐND, dùng để kiểm soát nhân sự địa phương và bãi nhiệm người không đủ tiêu chuẩn."
+  },
+  {
+    "ID": 350,
+    "CauHoi": "Chủ tịch Ủy ban nhân dân các cấp đều do nhân dân địa phương bầu ra trực tiếp theo nguyên tắc phổ thông đầu phiếu.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo cơ chế hình thành, Chủ tịch UBND không do nhân dân bầu trực tiếp mà do Hội đồng nhân dân cùng cấp (cơ quan đại diện của nhân dân) bầu ra."
+  },
+  {
+    "ID": 351,
+    "CauHoi": "Chủ tịch nước do cử tri cả nước trực tiếp bầu ra thông qua hình thức phổ thông đầu phiếu.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo Đề cương, Chủ tịch nước không do cử tri bầu trực tiếp mà do Quốc hội bầu trong số các đại biểu Quốc hội và chịu trách nhiệm, báo cáo công tác trước Quốc hội."
+  },
+  {
+    "ID": 352,
+    "CauHoi": "Khi đi thăm các quốc gia khác, Chủ tịch nước thực hiện vai trò đối ngoại với tư cách là người đứng đầu cơ quan hành chính nhà nước cao nhất.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khi đi thăm các nước, Chủ tịch nước không đi với tư cách người đứng đầu một cơ quan hành chính (vai trò này thuộc về Thủ tướng), mà đại diện với tư cách Nguyên thủ quốc gia, là hình ảnh của đất nước Việt Nam."
+  },
+  {
+    "ID": 353,
+    "CauHoi": "Theo Hiến pháp 1946, Chủ tịch nước có quyền lực rất lớn và không phải chịu trách nhiệm trước Nghị viện, ngoại trừ trường hợp phạm tội phản quốc.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Hiến pháp 1946 quy định mô hình 'Nguyên thủ quốc gia quyền lực', trong đó Chủ tịch nước không phải chịu trách nhiệm trước Quốc hội (trừ tội phản quốc) và có quyền bác bỏ đạo luật hoặc giải tán Nghị viện."
+  },
+  {
+    "ID": 354,
+    "CauHoi": "Mô hình 'Nguyên thủ tập thể' (Hội đồng Nhà nước) được thiết lập lần đầu tiên trong Hiến pháp năm 1959.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Mô hình 'Nguyên thủ tập thể' (Hội đồng Nhà nước) được thiết lập trong Hiến pháp năm 1980 (chịu ảnh hưởng từ mô hình Liên Xô). Hiến pháp 1959 là mô hình 'Nguyên thủ tập thể phối hợp' vẫn có Chủ tịch nước cá nhân."
+  },
+  {
+    "ID": 355,
+    "CauHoi": "Hiến pháp 2013 là bản Hiến pháp đầu tiên ghi nhận một cách rõ ràng quyền 'Thống lĩnh lực lượng vũ trang nhân dân' của Chủ tịch nước.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đề cương ghi rõ một trong những điểm mới nổi bật của Hiến pháp 2013 là lần đầu tiên ghi rõ Chủ tịch nước có quyền 'Thống lĩnh lực lượng vũ trang nhân dân' tại Điều 88 thay vì quy định chung chung như trước."
+  },
+  {
+    "ID": 356,
+    "CauHoi": "Danh sách các thành viên của Hội đồng Quốc phòng và An ninh do Chủ tịch nước tự mình quyết định tuyệt đối mà không cần cơ quan nào phê chuẩn.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo quy định, danh sách các thành viên Hội đồng Quốc phòng và An ninh do Chủ tịch nước đề xuất nhưng bắt buộc phải được Quốc hội phê chuẩn."
+  },
+  {
+    "ID": 357,
+    "CauHoi": "Trong thời chiến, nếu Quốc hội không thể họp được, Hội đồng Quốc phòng và An ninh có quyền tự quyết định ban bố tình trạng chiến tranh.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Trong thời chiến hoặc tình huống khẩn cấp mà Quốc hội không thể họp được, Hội đồng Quốc phòng và An ninh chỉ có thẩm quyền trình Ủy ban Thường vụ Quốc hội quyết định tình trạng chiến tranh, không được tự quyết định."
+  },
+  {
+    "ID": 358,
+    "CauHoi": "Chủ tịch nước có quyền đề nghị Ủy ban Thường vụ Quốc hội xem xét lại pháp lệnh trong thời hạn 10 ngày trước khi công bố.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đây là nhóm quyền hạn liên quan đến lập pháp của Chủ tịch nước. Nếu pháp lệnh đó vẫn được tán thành mà Chủ tịch nước không nhất trí thì sẽ trình Quốc hội quyết định."
+  },
+  {
+    "ID": 359,
+    "CauHoi": "Theo Hiến pháp 2013, Chính phủ chỉ thực hiện chức năng quản lý hành chính nhà nước mà không thực hiện quyền hành pháp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điểm mới và quan trọng nhất của Hiến pháp 2013 là xác định Chính phủ không chỉ 'hành chính' (quản lý nhà nước) mà còn là cơ quan 'thực hiện quyền hành pháp' (thực thi quyền lực chính trị, đề xuất chính sách)."
+  },
+  {
+    "ID": 360,
+    "CauHoi": "Theo cơ cấu nhân sự của Chính phủ, bắt buộc tất cả các Bộ trưởng đều phải là Đại biểu Quốc hội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo Hiến pháp 2013, trong cơ cấu nhân sự của Chính phủ, chỉ có Thủ tướng Chính phủ mới bắt buộc phải là Đại biểu Quốc hội. Phó Thủ tướng và Bộ trưởng không bắt buộc."
+  },
+  {
+    "ID": 361,
+    "CauHoi": "Ngân hàng Nhà nước Việt Nam là một trong những Cơ quan ngang Bộ thuộc cơ cấu tổ chức của Chính phủ.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo cơ cấu bộ máy Chính phủ, có 04 Cơ quan ngang Bộ là: Văn phòng Chính phủ, Thanh tra Chính phủ, Ngân hàng Nhà nước Việt Nam và Ủy ban Dân tộc. Người đứng đầu cơ quan này là thành viên Chính phủ."
+  },
+  {
+    "ID": 362,
+    "CauHoi": "Đài Truyền hình Việt Nam (VTV) có vị trí pháp lý là một Cơ quan ngang Bộ thuộc Chính phủ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Về mặt pháp luật hiện hành, Đài Truyền hình Việt Nam (VTV), Đài Tiếng nói Việt Nam (VOV) và Thông tấn xã Việt Nam được quy định là các Cơ quan thuộc Chính phủ (đơn vị sự nghiệp), không phải là Cơ quan ngang Bộ."
+  },
+  {
+    "ID": 363,
+    "CauHoi": "Phiên họp của Chính phủ có thể được tiến hành hợp lệ nếu có quá nửa (1/2) tổng số thành viên Chính phủ tham dự.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo quy định về hoạt động của Chính phủ, phiên họp chỉ được tiến hành khi có ít nhất hai phần ba (2/3) tổng số thành viên Chính phủ tham dự."
+  },
+  {
+    "ID": 364,
+    "CauHoi": "Trong phiên họp Chính phủ, khi biểu quyết một vấn đề, nếu số phiếu ngang nhau thì quyết định bị hủy bỏ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Luật quy định trong phiên họp Chính phủ, nếu biểu quyết ngang nhau thì kết quả cuối cùng được thực hiện theo ý kiến mà Thủ tướng Chính phủ đã biểu quyết."
+  },
+  {
+    "ID": 365,
+    "CauHoi": "Thủ tướng Chính phủ có quyền phê chuẩn kết quả bầu Chủ tịch Ủy ban nhân dân cấp tỉnh.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Trong hoạt động điều hành cá nhân, Thủ tướng Chính phủ có quyền về nhân sự là phê chuẩn việc bầu, miễn nhiệm, cách chức Chủ tịch, Phó Chủ tịch UBND cấp tỉnh."
+  },
+  {
+    "ID": 366,
+    "CauHoi": "Khi một quyết định của tập thể Chính phủ được thông qua gây hậu quả, Bộ trưởng đã phản đối tại phiên họp đó sẽ được miễn hoàn toàn trách nhiệm.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo nguyên tắc trách nhiệm liên đới, một khi quyết định đã được đa số thông qua, nó trở thành quyết định tập thể và mọi thành viên đều phải chịu trách nhiệm liên đới. Ý kiến phản đối chỉ là cơ sở để xem xét giảm nhẹ mức độ lỗi chính trị về sau."
+  },
+  {
+    "ID": 367,
+    "CauHoi": "Chủ tịch nước bổ nhiệm, miễn nhiệm Phó Thủ tướng, Bộ trưởng trên cơ sở Nghị quyết phê chuẩn của Quốc hội.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Về mối quan hệ nhân sự, Quốc hội sẽ tiến hành phê chuẩn việc bổ nhiệm các chức danh này, sau đó căn cứ vào nghị quyết của Quốc hội, Chủ tịch nước mới ra quyết định bổ nhiệm chính thức."
+  },
+  {
+    "ID": 368,
+    "CauHoi": "Hiến pháp 2013 chính thức bổ sung cụm từ 'thực hiện quyền tư pháp' khi quy định về chức năng của Tòa án nhân dân.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Trước đây Tòa án chỉ được gọi là cơ quan xét xử. Hiến pháp 2013 đã bổ sung cụm từ 'thực hiện quyền tư pháp' (Điều 102) để khẳng định vị thế độc lập và tầm quan trọng của Tòa án."
+  },
+  {
+    "ID": 369,
+    "CauHoi": "Trong quá trình giải quyết vụ án, Tòa án nhân dân không có thẩm quyền kiến nghị bãi bỏ các văn bản quy phạm pháp luật trái Hiến pháp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tòa án có nhiệm vụ xem xét tính hợp pháp của các văn bản. Trong quá trình xét xử, Tòa án có quyền phát hiện và kiến nghị cơ quan có thẩm quyền xem xét sửa đổi, bãi bỏ văn bản quy phạm pháp luật trái Hiến pháp, luật."
+  },
+  {
+    "ID": 370,
+    "CauHoi": "Mọi bản án của hệ thống Tòa án tại Việt Nam đều bắt đầu bằng cụm từ 'Nhân danh Tòa án nhân dân tối cao'.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tòa án thực hiện quyền tư pháp quốc gia, do đó phán quyết nhân danh Nhà nước. Mọi bản án đều bắt đầu bằng cụm từ 'Nhân danh nước Cộng hòa xã hội chủ nghĩa Việt Nam'."
+  },
+  {
+    "ID": 371,
+    "CauHoi": "Tòa án nhân dân phải xét xử công khai trong tất cả các vụ án, không có ngoại lệ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Mặc dù xét xử công khai là nguyên tắc, nhưng Tòa án có thể xét xử kín trong trường hợp đặc biệt cần giữ bí mật nhà nước, thuần phong mỹ tục hoặc để bảo vệ người chưa thành niên."
+  },
+  {
+    "ID": 372,
+    "CauHoi": "Giám đốc thẩm và Tái thẩm là cấp xét xử thứ ba trong hệ thống Tòa án Việt Nam.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Nguyên tắc Tòa án là thực hiện chế độ hai cấp xét xử (Sơ thẩm và Phúc thẩm). Giám đốc thẩm và Tái thẩm không phải là một cấp xét xử mà là thủ tục xét lại bản án đã có hiệu lực."
+  },
+  {
+    "ID": 373,
+    "CauHoi": "Tại phiên tòa sơ thẩm, Hội thẩm nhân dân có quyền biểu quyết bản án ngang quyền với Thẩm phán.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo nguyên tắc có Hội thẩm tham gia xét xử, khi tham gia Hội đồng xét xử sơ thẩm, Hội thẩm nhân dân hoàn toàn độc lập và có quyền biểu quyết ngang hàng với Thẩm phán."
+  },
+  {
+    "ID": 374,
+    "CauHoi": "Để được tuyển chọn làm Thẩm phán Tòa án nhân dân tối cao, cá nhân bắt buộc phải có thời gian công tác tại hệ thống Tòa án.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Luật quy định trường hợp đặc biệt: Người không công tác tại Tòa án nhưng giữ chức vụ cao trong các cơ quan Trung ương, có kiến thức sâu rộng về pháp luật cũng có thể được tuyển chọn làm Thẩm phán TAND tối cao."
+  },
+  {
+    "ID": 375,
+    "CauHoi": "Quyết định bổ nhiệm Thẩm phán Tòa án nhân dân tối cao do Chủ tịch nước tự mình ban hành mà không cần sự đồng ý của cơ quan khác.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Đối với Thẩm phán TAND tối cao, quy trình bổ nhiệm yêu cầu bắt buộc phải được Quốc hội phê chuẩn trước khi Chủ tịch nước ra quyết định bổ nhiệm."
+  },
+  {
+    "ID": 376,
+    "CauHoi": "Nhiệm kỳ đầu tiên của Thẩm phán được quy định là 05 năm.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo quy định, nhiệm kỳ đầu của Thẩm phán là 05 năm. Nếu Thẩm phán đó được bổ nhiệm lại thì các nhiệm kỳ tiếp theo sẽ kéo dài 10 năm."
+  },
+  {
+    "ID": 377,
+    "CauHoi": "Để trở thành Hội thẩm nhân dân, công dân bắt buộc phải sở hữu bằng cử nhân Luật.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tiêu chuẩn của Hội thẩm chỉ yêu cầu 'có kiến thức pháp lý' và am hiểu pháp luật, không bắt buộc phải có bằng cử nhân luật như Thẩm phán."
+  },
+  {
+    "ID": 378,
+    "CauHoi": "Hội thẩm nhân dân do Ủy ban Mặt trận Tổ quốc Việt Nam cùng cấp bầu ra.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Ủy ban Mặt trận Tổ quốc chỉ đóng vai trò 'lựa chọn và giới thiệu'. Cơ quan có thẩm quyền trực tiếp bầu ra Hội thẩm nhân dân là Hội đồng nhân dân cấp tỉnh hoặc cấp huyện."
+  },
+  {
+    "ID": 379,
+    "CauHoi": "Theo Luật Tổ chức Tòa án nhân dân sửa đổi, từ ngày 01/7/2025, Tòa án nhân dân cấp huyện sẽ đổi tên thành Tòa án nhân dân khu vực.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Luật sửa đổi quy định từ 01/7/2025, Tòa án nhân dân cấp huyện chính thức được đổi tên thành Tòa án nhân dân khu vực, không còn tổ chức cứng nhắc theo đơn vị hành chính cấp huyện."
+  },
+  {
+    "ID": 380,
+    "CauHoi": "Tòa án nhân dân tối cao có nhiệm vụ trực tiếp xét xử phúc thẩm các vụ án từ Tòa án cấp tỉnh đưa lên.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Việc xét xử phúc thẩm các vụ án từ cấp tỉnh đưa lên thuộc thẩm quyền của Tòa án nhân dân cấp cao. Tòa án nhân dân tối cao chỉ tập trung làm nhiệm vụ Giám đốc thẩm, tái thẩm và tổng kết án lệ."
+  },
+  {
+    "ID": 381,
+    "CauHoi": "Ủy ban Thẩm phán được thiết lập tại cả Tòa án nhân dân cấp tỉnh và Tòa án nhân dân cấp huyện/khu vực.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Cơ cấu tổ chức của Tòa án nhân dân cấp cơ sở (huyện/khu vực) không tổ chức Ủy ban Thẩm phán. Cơ quan này chỉ có ở cấp Tòa án nhân dân tỉnh trở lên."
+  },
+  {
+    "ID": 382,
+    "CauHoi": "Từ Hiến pháp 2013, Viện kiểm sát nhân dân không còn thực hiện chức năng 'Kiểm sát chung' đối với văn bản của Chính phủ.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Chức năng của VKSND đã được thu hẹp, tập trung vào lĩnh vực tư pháp. Chức năng 'Kiểm sát chung' đã được chuyển giao cho hệ thống Thanh tra Chính phủ và cơ quan hành chính."
+  },
+  {
+    "ID": 383,
+    "CauHoi": "Chức năng thực hành quyền công tố của Viện kiểm sát nhân dân chỉ bắt đầu từ khi xét xử tại phiên tòa.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Quyền công tố của Viện kiểm sát nhân dân bắt đầu ngay từ khi khởi tố vụ án và kéo dài xuyên suốt quá trình điều tra, truy tố đến khi xét xử tại phiên tòa."
+  },
+  {
+    "ID": 384,
+    "CauHoi": "Viện trưởng Viện kiểm sát nhân dân tối cao có thẩm quyền bổ nhiệm tất cả các ngạch Kiểm sát viên trong ngành Kiểm sát.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Viện trưởng VKSND tối cao bổ nhiệm các ngạch Cao cấp, Trung cấp, Sơ cấp. Tuy nhiên, ngạch Kiểm sát viên VKSND tối cao thuộc thẩm quyền bổ nhiệm trực tiếp của Chủ tịch nước."
+  },
+  {
+    "ID": 385,
+    "CauHoi": "Viện kiểm sát nhân dân hoạt động theo nguyên tắc tập trung thống nhất lãnh đạo trong toàn ngành.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đây là nguyên tắc đặc thù của Viện kiểm sát, theo đó Viện trưởng Viện kiểm sát cấp dưới chịu sự lãnh đạo trực tiếp của Viện trưởng cấp trên và toàn ngành chịu sự lãnh đạo của Viện trưởng tối cao."
+  },
+  {
+    "ID": 386,
+    "CauHoi": "Tại các Viện kiểm sát từ cấp tỉnh trở lên, Viện trưởng có quyền tự mình quyết định phương hướng công tác nhân sự mà không cần tham vấn tập thể.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo nguyên tắc kết hợp Lãnh đạo tập thể với Chế độ thủ trưởng, mỗi VKS từ cấp tỉnh trở lên phải thành lập Ủy ban kiểm sát để thảo luận tập thể các vấn đề quan trọng trước khi Viện trưởng ra quyết định."
+  },
+  {
+    "ID": 387,
+    "CauHoi": "Khi nhận thấy chỉ đạo của Viện trưởng trái pháp luật, Kiểm sát viên có quyền từ chối thi hành ngay lập tức.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Kiểm sát viên có quyền báo cáo bằng văn bản và bảo lưu ý kiến. Nhưng nếu Viện trưởng vẫn giữ nguyên quyết định thì Kiểm sát viên vẫn phải thi hành, và Viện trưởng sẽ chịu hoàn toàn trách nhiệm pháp lý."
+  },
+  {
+    "ID": 388,
+    "CauHoi": "Cơ quan điều tra của Viện kiểm sát nhân dân tối cao có chức năng điều tra các tội phạm về tham nhũng, chức vụ xảy ra trong hoạt động tư pháp.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đây là cơ quan điều tra chuyên biệt của ngành Kiểm sát nhằm đảm bảo tính khách quan, chuyên điều tra tội phạm xâm phạm hoạt động tư pháp và tham nhũng chức vụ trong hệ thống tư pháp."
+  },
+  {
+    "ID": 389,
+    "CauHoi": "Trong hoạt động tố tụng, Tòa án nhân dân có thẩm quyền kiểm sát hoạt động của Viện kiểm sát nhân dân.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Viện kiểm sát nhân dân mới là cơ quan có chức năng 'kiểm sát hoạt động tư pháp' của Tòa án (ví dụ kháng nghị bản án). Tòa án chỉ kiểm tra tính đúng đắn của cáo trạng thông qua hoạt động xét xử chứ không có chức năng 'kiểm sát'."
+  },
+  {
+    "ID": 390,
+    "CauHoi": "Nhiệm kỳ của Viện trưởng Viện kiểm sát nhân dân tối cao gắn liền với nhiệm kỳ của Quốc hội.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đề cương ghi rõ nhiệm kỳ của Viện trưởng Viện kiểm sát nhân dân tối cao đi theo nhiệm kỳ của Quốc hội. Khi Quốc hội hết nhiệm kỳ, Viện trưởng tiếp tục làm việc đến khi Quốc hội khóa mới bầu người thay thế."
+  },
+  {
+    "ID": 391,
+    "CauHoi": "Chính quyền địa phương ở Việt Nam là các thực thể độc lập, không chịu sự lãnh đạo của chính quyền Trung ương.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Chính quyền địa phương là một bộ phận hợp thành chính quyền nhà nước thống nhất, không độc lập tách biệt mà phải chấp hành các quy định, quyết định của chính quyền trung ương."
+  },
+  {
+    "ID": 392,
+    "CauHoi": "Chủ thể duy nhất có thẩm quyền thực hiện việc phân quyền cho chính quyền địa phương là Quốc hội.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Luật Tổ chức Chính quyền địa phương quy định Quốc hội là chủ thể duy nhất có quyền phân quyền, thông qua hình thức ban hành luật hoặc nghị quyết."
+  },
+  {
+    "ID": 393,
+    "CauHoi": "Trong hoạt động phân cấp, chủ thể phân cấp sẽ không phải chịu trách nhiệm về kết quả thực hiện nhiệm vụ đã phân cấp cho cấp dưới.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo đặc điểm của hoạt động phân cấp, chủ thể phân cấp vẫn phải chịu trách nhiệm trước pháp luật về kết quả thực hiện nhiệm vụ, quyền hạn mà mình phân cấp cho cấp dưới."
+  },
+  {
+    "ID": 394,
+    "CauHoi": "Việc ủy quyền trong hoạt động chính quyền địa phương bắt buộc phải được thể hiện bằng một văn bản quy phạm pháp luật.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Đề cương nêu rõ: 'Việc uỷ quyền được thể hiện trong văn bản nhưng không bắt buộc là văn bản quy phạm pháp luật'."
+  },
+  {
+    "ID": 395,
+    "CauHoi": "Nghị quyết 203/2025/QH15 định hướng thiết kế chính quyền địa phương ở Việt Nam thành hệ thống hai cấp: cấp tỉnh và cấp xã.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Nghị quyết số 72/2025 đã đặt nền móng cho việc thiết kế chính quyền địa phương tinh gọn thành hai cấp cơ bản là chính quyền địa phương cấp tỉnh và chính quyền địa phương cấp xã."
+  },
+  {
+    "ID": 396,
+    "CauHoi": "Số lượng đại biểu Hội đồng nhân dân tại mọi tỉnh, thành phố trực thuộc trung ương đều bị giới hạn ở mức tối đa giống nhau.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Riêng Hội đồng nhân dân Thành phố Hà Nội và Thành phố Hồ Chí Minh có số lượng đại biểu tối đa được quy định là 125 đại biểu, cao hơn so với các chính quyền địa phương cấp tỉnh khác do đặc thù quy mô."
+  },
+  {
+    "ID": 397,
+    "CauHoi": "Ban Đô thị là tổ chức được thành lập bắt buộc tại tất cả các Hội đồng nhân dân cấp tỉnh trên toàn quốc.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Các ban cơ bản của HĐND tỉnh là Kinh tế-Ngân sách, Văn hóa-Xã hội, Pháp chế. Riêng Ban Đô thị chỉ được thành lập ở Hội đồng nhân dân các Thành phố trực thuộc Trung ương."
+  },
+  {
+    "ID": 398,
+    "CauHoi": "Hội đồng nhân dân cấp xã hiện nay được quy định bao gồm đầy đủ 3 ban chuyên môn: Ban Pháp chế, Ban Kinh tế - Ngân sách và Ban Văn hóa - Xã hội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Để tinh gọn biên chế, HĐND cấp xã chỉ bao gồm 02 Ban cơ bản là: Ban Pháp chế và Ban Kinh tế - Xã hội (gộp chung các mảng kinh tế, ngân sách, văn hóa, xã hội)."
+  },
+  {
+    "ID": 399,
+    "CauHoi": "Tại các thành phố áp dụng mô hình chính quyền đô thị, nơi không tổ chức Hội đồng nhân dân cấp phường, Ủy ban nhân dân cấp phường sẽ hoạt động theo chế độ thủ trưởng.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Ở những nơi không tổ chức HĐND cấp phường, UBND phường không còn là cơ quan chấp hành của HĐND cùng cấp mà chuyển sang hoạt động độc lập theo chế độ thủ trưởng như một cơ quan hành chính cấp dưới."
+  },
+  {
+    "ID": 400,
+    "CauHoi": "Thành viên của Ủy ban nhân dân các cấp bắt buộc phải là đại biểu Hội đồng nhân dân cùng cấp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Mặc dù UBND do HĐND bầu ra, nhưng luật quy định thành viên của Ủy ban nhân dân (bao gồm Chủ tịch, Phó Chủ tịch, Ủy viên) không nhất thiết phải là đại biểu Hội đồng nhân dân."
+  }
+]
